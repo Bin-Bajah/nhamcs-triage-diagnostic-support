@@ -1,0 +1,135 @@
+DOWNLOAD LOG
+   file  survey_year  records
+ed2016         2016    19467
+ED2017         2017    16709
+ED2018         2018    20291
+ed2019         2019    19481
+ed2020         2020    14860
+ed2021         2021    16207
+ed2022         2022    16025
+
+FLOW
+            downloaded  excluded   final
+FILE_YEAR                              
+2016            19467       397   19070
+2017            16709       329   16380
+2018            20291       408   19883
+2019            19481       219   19262
+2020            14860       263   14597
+2021            16207       187   16020
+2022            16025       359   15666
+Total          123040      2162  120878
+
+EXCLUSIONS
+ FILE_YEAR                                           2016  2017  ...  2021  2022
+diag_reason                                                     ...            
+DIAG1 missing / blank (-9)                            99    62  ...    75   227
+ZZZ0 noncodable / insufficient information / il...    24    14  ...    46    65
+ZZZ1 left before being seen (2016-2018 only)         190   144  ...     0     0
+ZZZ2 transferred / sent to specialist (not a di...    14    26  ...     6    12
+ZZZ4 entry of 'none' / 'no diagnosis' / 'healthy'     69    80  ...    56    46
+ZZZ5 'not applicable' / 'not available' / 'blank'      1     3  ...     4     9
+
+[6 rows x 7 columns]
+
+MERGED INTO OTHER (dev <1%): ['Blood and immune disorders', 'Eye', 'Neoplasms', 'Other']
+
+CLASS DIST
+                                              n_dev  pct_dev  ...  n_2020  pct_2020
+DIAG_GROUP                                                   ...                  
+Symptoms and signs not elsewhere classified  18031    24.17  ...    3565     24.42
+Injury and poisoning                         14069    18.86  ...    2693     18.45
+Respiratory system                            7831    10.50  ...    1119      7.67
+Musculoskeletal system                        5680     7.61  ...    1034      7.08
+Digestive system                              4408     5.91  ...     916      6.28
+Mental and behavioural disorders              3825     5.13  ...     900      6.17
+Genitourinary system                          3808     5.10  ...     772      5.29
+Skin and subcutaneous tissue                  2683     3.60  ...     494      3.38
+Circulatory system                            2489     3.34  ...     551      3.77
+Factors influencing health status             2391     3.21  ...     768      5.26
+Infectious and parasitic diseases             2127     2.85  ...     386      2.64
+Pregnancy and childbirth                      1542     2.07  ...     296      2.03
+Other                                         1510     2.02  ...     436      2.99
+Nervous system                                1503     2.01  ...     254      1.74
+Ear                                           1462     1.96  ...     181      1.24
+Endocrine, nutritional and metabolic          1236     1.66  ...     232      1.59
+
+[16 rows x 6 columns]
+
+RAW GROUP DIST (dev)
+                                              n_dev  pct_dev
+GROUP_RAW                                                  
+Symptoms and signs not elsewhere classified  18031   24.172
+Injury and poisoning                         14069   18.861
+Respiratory system                            7831   10.498
+Musculoskeletal system                        5680    7.614
+Digestive system                              4408    5.909
+Mental and behavioural disorders              3825    5.128
+Genitourinary system                          3808    5.105
+Skin and subcutaneous tissue                  2683    3.597
+Circulatory system                            2489    3.337
+Factors influencing health status             2391    3.205
+Infectious and parasitic diseases             2127    2.851
+Pregnancy and childbirth                      1542    2.067
+Nervous system                                1503    2.015
+Ear                                           1462    1.960
+Endocrine, nutritional and metabolic          1236    1.657
+Eye                                            720    0.965
+Blood and immune disorders                     438    0.587
+Neoplasms                                      188    0.252
+Other                                          164    0.220
+
+MISSING
+            before_dev  after_dev  ...  before_2020  after_2020
+AGE              0.00       0.00  ...         0.00        0.00
+TEMPF            6.17       6.17  ...         7.52        7.52
+PULSE            6.57       6.69  ...         6.97        7.07
+RESPR            5.11       5.43  ...         5.85        6.20
+BPSYS           11.50      11.52  ...        10.25       10.27
+BPDIAS          11.63      11.66  ...        10.41       10.43
+POPCT            6.87       7.16  ...         8.77        9.14
+PAINSCALE       34.47      34.47  ...        43.26       43.26
+TOTCHRON         1.34       1.34  ...         2.55        2.55
+ASTHMA           0.00       0.00  ...         0.00        0.00
+COPD             0.00       0.00  ...         0.00        0.00
+CHF              0.00       0.00  ...         0.00        0.00
+CAD              0.00       0.00  ...         0.00        0.00
+HTN              0.00       0.00  ...         0.00        0.00
+DIABTYP1         0.00       0.00  ...         0.00        0.00
+DIABTYP2         0.00       0.00  ...         0.00        0.00
+CKD              0.00       0.00  ...         0.00        0.00
+CANCER           0.00       0.00  ...         0.00        0.00
+DEPRN            0.00       0.00  ...         0.00        0.00
+OBESITY          0.00       0.00  ...         0.00        0.00
+NOCHRON          0.00       0.00  ...         0.00        0.00
+SEX              0.00       0.00  ...         0.00        0.00
+IMMEDR          21.73      21.73  ...        30.37       30.37
+ARREMS           2.98       2.98  ...         4.61        4.61
+RFV1             0.12       0.12  ...         0.04        0.04
+RFV2            34.33      34.33  ...        35.62       35.62
+RFV3            59.53      59.53  ...        61.14       61.14
+RFV4            76.82      76.82  ...        78.47       78.47
+RFV5            87.64      87.64  ...        88.78       88.78
+
+[29 rows x 6 columns]
+
+VARIABLE USE counts
+ use
+Excluded          919
+Input              29
+Splitting only      2
+Target              1
+Name: count, dtype: int64
+n classes: 16
+
+YEAR x REGION
+ REGION  Midwest  Northeast  South   West     All
+YEAR                                            
+2016       4438       2946   6500   5186   19070
+2017       4050       2712   6449   3169   16380
+2018       4423       4458   7049   3953   19883
+2019       4397       4045   7105   3715   19262
+2020       3213       3157   4865   3362   14597
+2021       4069       3200   4684   4067   16020
+2022       4436       3378   4009   3843   15666
+All       29026      23896  40661  27295  120878

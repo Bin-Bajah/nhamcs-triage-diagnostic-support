@@ -1,0 +1,12 @@
+PASS - Model columns are all flagged 'Input' in the variable-use table | 29 columns used, all in the 29 allowed inputs
+PASS - No forbidden-pattern variable names among inputs | flagged: []
+PASS - DIAG1 and splitting variables are not inputs | DIAG1, DIAG_GROUP, YEAR, REGION absent from X
+PASS - Development data contain only 2016-2019 | years: [2016, 2017, 2018, 2019]
+PASS - Temporal test years (2021-2022) are not in development data | test years [2021, 2022]
+PASS - Class list learned on development years only | 16 classes
+PASS - Proper-training, calibration and test indices are disjoint in all 10 runs | 10 runs checked
+PASS - Imputer medians equal the TRAINING medians | max|fit-train|=0.00e+00
+PASS - Scaler mean equals the TRAINING mean after imputation | means match
+PASS - RFV vocabulary = codes seen >=30 times in TRAINING data only | vocab size 364 (+ 'other')
+PASS - Codes that occur only outside the training part are absent from the vocabulary | 16 codes never seen in training
+PASS - Permuted-label control gives near-chance macro F1 (no hidden answer in inputs) | macro F1=0.024, accuracy=0.242 (majority-class share 0.242; chance macro F1 ~0.062)

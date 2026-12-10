@@ -1,0 +1,5 @@
+params,mean_f1_macro
+"{""learning_rate"": 0.05, ""max_depth"": 4}",0.37825266447584943
+"{""learning_rate"": 0.05, ""max_depth"": 6}",0.3652923940749311
+"{""learning_rate"": 0.1, ""max_depth"": 4}",0.3659287915449918
+"{""learning_rate"": 0.1, ""max_depth"": 6}",0.3611208130401357

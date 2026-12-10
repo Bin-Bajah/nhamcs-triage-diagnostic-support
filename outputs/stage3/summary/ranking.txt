@@ -1,0 +1,19 @@
+Best ensemble (Test 1 macro F1, Feature Set B): XGB
+
+Test 1 ranking by macro F1 (Feature Set B):
+model
+XGB      0.4828
+MLP      0.4822
+STACK    0.4821
+LGBM     0.4764
+SVM      0.4742
+RF       0.4222
+
+Test 3 ranking by macro F1 (Feature Set B):
+model
+LGBM     0.4528
+MLP      0.4503
+STACK    0.4490
+XGB      0.4472
+SVM      0.4400
+RF       0.3897

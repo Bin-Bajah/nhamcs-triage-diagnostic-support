@@ -1,0 +1,10 @@
+test,model,metric,feature_set_A,feature_set_B,gain
+Test 3,SVM,f1_macro,0.4377,0.44,0.0023
+Test 3,SVM,auc_ovr_macro,0.8715,0.8789,0.0074
+Test 3,SVM,accuracy,0.5341,0.5354,0.0013
+Test 3,MLP,f1_macro,0.4462,0.4503,0.0041
+Test 3,MLP,auc_ovr_macro,0.8805,0.8855,0.005
+Test 3,MLP,accuracy,0.5385,0.5446,0.0061
+Test 3,XGB,f1_macro,0.4413,0.4472,0.0059
+Test 3,XGB,auc_ovr_macro,0.8776,0.8853,0.0077
+Test 3,XGB,accuracy,0.5288,0.5352,0.0064

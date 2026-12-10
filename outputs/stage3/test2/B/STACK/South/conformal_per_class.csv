@@ -1,0 +1,49 @@
+alpha,group,n,coverage
+0.05,Circulatory system,955,0.9057591623036649
+0.05,Digestive system,1624,0.9550492610837439
+0.05,Ear,537,0.8603351955307262
+0.05,"Endocrine, nutritional and metabolic",454,0.7797356828193832
+0.05,Factors influencing health status,783,0.8071519795657727
+0.05,Genitourinary system,1458,0.9403292181069959
+0.05,Infectious and parasitic diseases,733,0.9085948158253752
+0.05,Injury and poisoning,5041,0.9875024796667328
+0.05,Mental and behavioural disorders,855,0.9415204678362573
+0.05,Musculoskeletal system,2201,0.9568378009995456
+0.05,Nervous system,545,0.7981651376146789
+0.05,Other,534,0.7602996254681648
+0.05,Pregnancy and childbirth,608,0.8832236842105263
+0.05,Respiratory system,3149,0.9768180374722134
+0.05,Skin and subcutaneous tissue,1065,0.9492957746478873
+0.05,Symptoms and signs not elsewhere classified,6561,0.9925316262764823
+0.1,Circulatory system,955,0.8219895287958116
+0.1,Digestive system,1624,0.9076354679802956
+0.1,Ear,537,0.7858472998137802
+0.1,"Endocrine, nutritional and metabolic",454,0.5
+0.1,Factors influencing health status,783,0.6270753512132823
+0.1,Genitourinary system,1458,0.8600823045267489
+0.1,Infectious and parasitic diseases,733,0.713506139154161
+0.1,Injury and poisoning,5041,0.9654830390795477
+0.1,Mental and behavioural disorders,855,0.8608187134502924
+0.1,Musculoskeletal system,2201,0.9223080417991822
+0.1,Nervous system,545,0.653211009174312
+0.1,Other,534,0.5936329588014981
+0.1,Pregnancy and childbirth,608,0.7828947368421053
+0.1,Respiratory system,3149,0.9453794855509685
+0.1,Skin and subcutaneous tissue,1065,0.8676056338028169
+0.1,Symptoms and signs not elsewhere classified,6561,0.9750038103947569
+0.2,Circulatory system,955,0.6167539267015707
+0.2,Digestive system,1624,0.7666256157635468
+0.2,Ear,537,0.6443202979515829
+0.2,"Endocrine, nutritional and metabolic",454,0.2643171806167401
+0.2,Factors influencing health status,783,0.39080459770114945
+0.2,Genitourinary system,1458,0.6659807956104252
+0.2,Infectious and parasitic diseases,733,0.39836289222373805
+0.2,Injury and poisoning,5041,0.9305693314818488
+0.2,Mental and behavioural disorders,855,0.7216374269005847
+0.2,Musculoskeletal system,2201,0.8064516129032258
+0.2,Nervous system,545,0.44036697247706424
+0.2,Other,534,0.43820224719101125
+0.2,Pregnancy and childbirth,608,0.6677631578947368
+0.2,Respiratory system,3149,0.876468720228644
+0.2,Skin and subcutaneous tissue,1065,0.6291079812206573
+0.2,Symptoms and signs not elsewhere classified,6561,0.9274500838286847

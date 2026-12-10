@@ -1,0 +1,31 @@
+case,test_row,true,predicted,feature,shap
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,RFV_52050,2.3224278736521033
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,RFV_54050,1.3426356287016186
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,PAINSCALE,-0.19235647403264025
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,RFV_14400,0.18321260363875694
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,AGE,0.1701138910322882
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,RFV_15451,0.16451603173226326
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,NOCHRON,0.1599329716592574
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,RFV_10100,0.15590990961648624
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,RFV_15300,0.09114803790378938
+Correct suggestion,16889,Injury and poisoning,Injury and poisoning,TOTCHRON,0.059509794987866786
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,RFV_55050,1.700609683684387
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,RFV_58050,1.195716214680111
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,AGE,0.19251217736734008
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,RFV_14400,0.09976168586658174
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,RFV_15451,0.09344004882573893
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,RFV_10100,0.09287788019576132
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,TOTCHRON,0.0884190824875475
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,PULSE,0.07719630912534098
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,RESPR,0.06777260133603513
+Incorrect suggestion,23417,Musculoskeletal system,Injury and poisoning,ARREMS_2,0.06215508836619812
+Referred,30422,Musculoskeletal system,Musculoskeletal system,RFV_19351,1.7103930749028415
+Referred,30422,Musculoskeletal system,Musculoskeletal system,PAINSCALE,0.37740369480112007
+Referred,30422,Musculoskeletal system,Musculoskeletal system,AGE,0.2400992800056407
+Referred,30422,Musculoskeletal system,Musculoskeletal system,RFV_15451,0.12020115662526532
+Referred,30422,Musculoskeletal system,Musculoskeletal system,RFV_19051,-0.08443442823815085
+Referred,30422,Musculoskeletal system,Musculoskeletal system,RFV_15300,0.06882389818716483
+Referred,30422,Musculoskeletal system,Musculoskeletal system,RESPR,0.06820710135035611
+Referred,30422,Musculoskeletal system,Musculoskeletal system,TEMPF,0.06183393173251451
+Referred,30422,Musculoskeletal system,Musculoskeletal system,RFV_10100,0.058240383263282354
+Referred,30422,Musculoskeletal system,Musculoskeletal system,IMMEDR_4,-0.055185089974059305

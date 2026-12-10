@@ -1,0 +1,713 @@
+code,rfv,description,n
+15451,1545.1,"Stomach and abdominal pain, cramps and spasms - Abdominal pain, cramps, spasms, NOS",11428
+14400,1440.0,Cough,10081
+15300,1530.0,Vomiting,9503
+10100,1010.0,Fever,8906
+15250,1525.0,Nausea,8436
+10501,1050.1,"Chest pain and related symptoms (not referable to a specific body system) - Chest pain, Soreness",8068
+14150,1415.0,Shortness of breath,7663
+12100,1210.0,"Headache, pain in head",7209
+58100,5810.0,"Accident, NOS (this code is used for the verbatim “accident’ or if an injury is documented but not",6626
+12250,1225.0,Vertigo - dizziness,4783
+14000,1400.0,Nasal congestion,4143
+15950,1595.0,Diarrhea,4052
+11650,1165.0,"Other symptoms or problems relating to psychological and mental disorders, NEC",3817
+14551,1455.1,"Symptoms referable to throat, raw throat - Soreness",3526
+25100,2510.0,"Hypertension, hypertensive",3485
+10601,1060.1,"Pain and related symptoms, NEC - Pain, unspecified",3219
+10200,1020.0,General weakness,2937
+55050,5505.0,"Head, neck, and face",2803
+58050,5805.0,Motor vehicle accident,2669
+11000,1100.0,Anxiety and nervousness,2578
+10552,1055.2,"Pain, specified site not referable to a specific body system - Side pain, flank pain",2563
+41150,4115.0,"Medication, other and unspecified kinds",2537
+18600,1860.0,Skin rash,2506
+14200,1420.0,Labored or difficult breathing (dyspnea),2151
+13551,1355.1,"Earache, or ear infection - Earache, pain",2045
+15452,1545.2,"Stomach and abdominal pain, cramps and spasms - Lower abdominal pain, cramps, spasms,",1815
+26250,2625.0,Asthma,1740
+11100,1110.0,Depression,1659
+10150,1015.0,"Tiredness, exhaustion",1578
+52250,5225.0,Upper extremity,1571
+10300,1030.0,Fainting (syncope),1560
+12050,1205.0,Convulsions,1547
+10050,1005.0,Chills,1516
+16500,1650.0,Painful urination,1398
+46050,4605.0,"Medical Counseling, NOS",1373
+15453,1545.3,"Stomach and abdominal pain, cramps and spasms - Upper abdominal pain, cramps, spasms",1367
+12201,1220.1,Disturbances of sensation - Loss of feeling (anesthesia),1359
+31300,3130.0,General psychiatric or psychological examination (mental health),1330
+15900,1590.0,Constipation,1311
+10351,1035.1,Symptoms of fluid abnormalities - Edema,1239
+22050,2205.0,Diabetes mellitus,1239
+10502,1050.2,"Chest pain and related symptoms (not referable to a specific body system) - Chest discomfort, pressure, tightness, heaviness",1233
+59300,5930.0,Complications of surgical or medical procedures and treatments,1228
+14250,1425.0,Wheezing,1218
+28000,2800.0,"Carbuncle, furuncle, boil, cellulitis, abscess, NEC (includes genital)",1217
+15001,1500.1,Symptoms of teeth and gums - Toothache,1173
+10950,1095.0,Disorders of motor functions,1139
+23050,2305.0,Functional psychoses,1107
+42050,4205.0,"Postoperative visit - uncomplicated, no complications mentioned",1105
+15702,1570.2,"Appetite, abnormal - Decreased appetite",1062
+55700,5570.0,Hand and finger(s),1056
+52100,5210.0,Facial area,1055
+18350,1835.0,Discoloration or abnormal pigmentation,1006
+59150,5915.0,Adverse effect of alcohol,990
+12600,1260.0,Abnormal pulsations and palpitations,948
+26400,2640.0,Other respiratory diseases,915
+12400,1240.0,Other symptoms referable to the nervous system,895
+17550,1755.0,Uterine and vaginal bleeding,891
+11500,1150.0,Abnormal drug usage,889
+10550,1055.0,"Pain, specified site not referable to a specific body system",888
+58400,5840.0,Unconscious on arrival,883
+25200,2520.0,Other heart disease,869
+12203,1220.3,Disturbances of sensation - Abnormal sensation (paresthesia),860
+14450,1445.0,"Head cold, upper respiratory infection (coryza)",859
+22150,2215.0,"Other endocrine, nutritional, metabolic and immunity diseases",852
+58150,5815.0,"Violence, NOS",839
+10554,1055.4,"Pain, specified site not referable to a specific body system - Facial pain",836
+27050,2705.0,Urinary tract disease except cystitis,834
+10250,1025.0,General ill feeling,800
+18702,1870.2,"Skin irritations, NEC - Itching",798
+13201,1320.1,Pain,787
+57550,5755.0,Insect,770
+11450,1145.0,Alcohol-related problems,770
+10551,1055.1,"Pain, specified site not referable to a specific body system - Rib pain",751
+55750,5575.0,"Injury, multiple or unspecified (wound check)",735
+15450,1545.0,"Stomach and abdominal pain, cramps and spasms",732
+17901,1790.1,Problems and other conditions related to pregnancy - Pain during pregnancy,721
+89980,8998.0,Insufficient information,718
+16450,1645.0,Frequency and urgency of urination,714
+10900,1090.0,"Allergy, NOS",687
+16401,1640.1,Abnormalities of urine - Blood in urine (hematuria),685
+10350,1035.0,Symptoms of fluid abnormalities,684
+25500,2550.0,Other disease of circulatory system,683
+26500,2650.0,"Diseases of the esophagus, stomach, and duodenum",673
+11300,1130.0,Behavioral disturbances,672
+61000,6100.0,For results of blood glucose tests,660
+55450,5545.0,Foot and toe(s),652
+13052,1305.2,Vision dysfunctions - Diminished vision,640
+16750,1675.0,"Urinary tract infection, NOS",635
+23650,2365.0,Migraine headache,625
+11550,1155.0,Delusions or hallucinations,622
+26310,2631.0,COVID-19 (added in 2020),614
+59100,5910.0,Adverse effect of drug abuse,596
+52050,5205.0,Head and neck area,585
+11302,1130.2,Behavioral disturbances - Hostile behavior,579
+57600,5760.0,"Animal ,snake, human",566
+14051,1405.1,Other symptoms of nose - Nosebleed (epistaxis),562
+14501,1450.1,General viral infection - Flu,562
+22500,2250.0,Anemia,560
+12000,1200.0,Abnormal involuntary movements,554
+10553,1055.3,"Pain, specified site not referable to a specific body system - Groin pain",539
+15801,1580.1,Gastrointestinal bleeding - Blood in stool (melena),536
+55400,5540.0,Ankle,529
+52200,5220.0,Lower extremity,512
+17902,1790.2,"Problems and other conditions related to pregnancy - Spotting, bleeding during pregnancy",509
+27350,2735.0,Diagnosed complications of pregnancy and puerperium,503
+55550,5555.0,Arm,502
+17751,1775.1,Pelvic symptoms - Pain,499
+23000,2300.0,Organic psychoses,491
+54050,5405.0,"Head, neck, and face",488
+45550,4555.0,"Suture - insertion, removal",487
+25250,2525.0,Cerebrovascular disease,487
+67000,6700.0,For other and unspecified test results,486
+12601,1260.1,Abnormal pulsations and palpitations - Increased heartbeat,485
+18650,1865.0,"Skin lesion, NOS",484
+14703,1470.3,Abnormalities of sputum or phlegm - Excessive sputum,481
+16052,1605.2,Symptoms referable to anus-rectum - Bleeding,474
+25150,2515.0,Ischemic heart disease,473
+15200,1520.0,Difficulty in swallowing (dysphagia),469
+16601,1660.1,Other urinary dysfunctions - Retention of urine,453
+17600,1760.0,Vaginal discharge,452
+28250,2825.0,Other diseases of the skin,450
+32050,3205.0,"Prenatal examination, routine",449
+10352,1035.2,"Symptoms of fluid abnormalities - Excessive sweating, perspiration",443
+19450,1945.0,Arm symptoms,426
+14552,1455.2,"Symptoms referable to throat, raw throat - Pain (burning, throat on fire)",425
+11351,1135.1,Disturbances of sleep - Insomnia,422
+12300,1230.0,Weakness (neurological),420
+17900,1790.0,Problems and other conditions related to pregnancy,419
+17903,1790.3,Problems and other conditions related to pregnancy - Symptoms of onset of labor,419
+26320,2632.0,"COVID-19, virus not identified (added in 2020)",418
+61100,6110.0,For other findings of blood tests,414
+10700,1070.0,"Bleeding, multiple or unspecified sites",411
+26650,2665.0,Diseases of the intestine and peritoneum,409
+13301,1330.1,Abnormal appearance of eyes - Abnormal color,405
+14300,1430.0,"Breathing problems, NEC",404
+55350,5535.0,Knee,393
+19600,1960.0,Hand and finger symptoms,389
+12603,1260.3,Abnormal pulsations and palpitations - Irregular heartbeat,380
+14750,1475.0,Congestion in chest,371
+29000,2900.0,Arthritis,369
+55300,5530.0,Leg,359
+18400,1840.0,"Infections of skin, NOS",359
+59050,5905.0,Adverse effect of medication,349
+48000,4800.0,"Progress visit, NOS (Use only when the only information given is progress or follow-up)",348
+19200,1920.0,Leg symptoms,348
+10400,1040.0,Weight gain,339
+55650,5565.0,Wrist,335
+13353,1335.3,"Other and unspecified symptoms referable to the eye, NEC - Swelling",329
+55500,5550.0,Shoulder,328
+17151,1715.1,"Symptoms of the scrotum and testes - Pain, aching, tenderness",326
+12350,1235.0,"Disorders of speech, speech disturbance",317
+54250,5425.0,Upper extremity,314
+13050,1305.0,Vision dysfunctions,314
+54200,5420.0,Lower extremity,313
+41110,4111.0,Noncompliance with medication therapy,313
+16600,1660.0,Other urinary dysfunctions,311
+47400,4740.0,Other social problems,310
+23700,2370.0,Other and unspecified diseases of the nervous system,304
+59002,5900.2,"Unintentional poisoning - Ingestion, inhalation, or exposure to potentially poisonous products",300
+26300,2630.0,Pneumonia,295
+13100,1310.0,Discharge from eye,295
+26700,2670.0,"Diseases of the liver, gallbladder, and pancreas",292
+10602,1060.2,"Pain and related symptoms, NEC - Cramps, spasms, site unspecified",290
+47351,4735.1,Legal problems - Police involvement in outpatient visit circumstances,288
+31000,3100.0,General medical examination,281
+20150,2015.0,Viral diseases,281
+57150,5715.0,Extremities,276
+71400,7140.0,Other reason for visit required by party other than the patient or the health care provider,270
+56150,5615.0,Digestive tract,268
+15802,1580.2,Gastrointestinal bleeding - Vomiting blood (hematemesis),268
+22000,2200.0,Diseases of the thyroid gland,268
+34100,3410.0,Exposure to other infectious diseases,261
+13350,1335.0,"Other and unspecified symptoms referable to the eye, NEC",260
+23300,2330.0,Other and unspecified mental disorders,259
+10801,1080.1,"General symptoms of infants (under 1 year of age), NEC - Cranky, crying too much, fussy, fidgety, irritable",258
+52300,5230.0,"Laceration and cuts, site unspecified",256
+21300,2130.0,Other malignant neoplasms,255
+15100,1510.0,Symptoms referable to mouth,254
+15651,1565.1,"Change in abdominal size (stomach size) - Distention, fullness, NOS",251
+19350,1935.0,Foot and toe symptoms,247
+10460,1046.0,"Symptoms of face, NEC",246
+45600,4560.0,"Other specific therapeutic procedures, NEC",239
+29100,2910.0,Other musculoskeletal or connective tissue disease,239
+26600,2660.0,Hernia of abdominal cavity,234
+89900,8990.0,"Problems, complaints, NEC (multiple medical problems)",233
+16150,1615.0,Other and unspecified symptoms referable to digestive system,232
+33110,3311.0,SARS-CoV-2 (Coronavirus disease [COVID-19]) test (added in 2020),232
+15350,1535.0,Heartburn and indigestion (dyspepsia),228
+58201,5820.1,"Suicide attempt - Overdose, intentional",228
+14701,1470.1,Abnormalities of sputum or phlegm - Coughing up blood,226
+34050,3405.0,Exposure to sexually transmitted disease (STD),226
+15050,1505.0,Symptoms referable to lips,224
+18800,1880.0,Other symptoms referable to skin,222
+16051,1605.1,Symptoms referable to anus-rectum - Pain,221
+13650,1365.0,"Other and unspecified symptoms referable to the ears, NEC",220
+16403,1640.3,Abnormalities of urine - Unusual color or odor,217
+12352,1235.2,"Disorders of speech, speech disturbance - Slurring",214
+18750,1875.0,Swelling of skin,210
+16003,1600.3,"Other symptoms or changes in bowel function - Changes in size, color, shape, or odor",209
+15000,1500.0,Symptoms of teeth and gums,208
+58200,5820.0,Suicide attempt,207
+54300,5430.0,"Contusion, abrasion, bruise, site unspecified",206
+55150,5515.0,Back,201
+32000,3200.0,"Pregnancy, unconfirmed (do not code with diagnosed complications of pregnancy or problems of",196
+50350,5035.0,Arm,192
+26000,2600.0,Upper respiratory infections except tonsillitis,192
+11352,1135.2,Disturbances of sleep - Sleepiness (hypersomnia),192
+14103,1410.3,Sinus problems - Sinus congestion,190
+14101,1410.1,Sinus problems - Pain and pressure,189
+18000,1800.0,Pain or soreness of breast,188
+17650,1765.0,Other vaginal symptoms,187
+15101,1510.1,"Symptoms referable to mouth - Pain, burning, soreness",182
+11304,1130.4,Behavioral disturbances - Temper problems,181
+58410,5841.0,State of consciousness not specified (this is the only thing that is stated),179
+56200,5620.0,Other and unspecified sites,179
+13653,1365.3,"Other and unspecified symptoms referable to the ears, NEC - Pulling at ears, picking at ears",178
+17651,1765.1,Other vaginal symptoms - Pain,178
+55100,5510.0,Eye,176
+45250,4525.0,Kidney dialysis,173
+33700,3370.0,Other and unspecified diagnostic tests,170
+20350,2035.0,Other and unspecified infectious and parasitic diseases,168
+17653,1765.3,"Other vaginal symptoms - Itching, burning",165
+18700,1870.0,"Skin irritations, NEC",165
+56100,5610.0,Skin,165
+55200,5520.0,Chest and abdomen,165
+13451,1345.1,Hearing dysfunctions - Diminished hearing,162
+58370,5837.0,Cardiac arrest,154
+14050,1405.0,Other symptoms of nose,154
+55600,5560.0,Elbow,154
+13552,1355.2,"Earache, or ear infection - Ear infection",154
+32400,3240.0,Other special examination,153
+23210,2321.0,Drug dependence,145
+50200,5020.0,Leg,144
+18403,1840.3,"Infections of skin, NOS - Infection of skin of leg, foot, or toe",144
+58180,5818.0,Intentional self-mutilation,143
+25350,2535.0,"Phlebitis, thrombophlebitis",142
+71370,7137.0,Direct admission to hospital,139
+33151,3315.1,Other blood test - Blood test for sexually transmitted disease,139
+14302,1430.2,"Breathing problems, NEC - Rapid breathing (hyperventilation)",137
+13202,1320.2,Itching,137
+14350,1435.0,Sneezing,137
+19800,1980.0,Other musculoskeletal symptoms,134
+54150,5415.0,Trunk area,134
+10450,1045.0,Weight loss,132
+11050,1105.0,Fears and phobias,131
+14550,1455.0,"Symptoms referable to throat, raw throat",131
+11400,1140.0,Smoking problems,131
+17050,1705.0,Penile discharge,129
+89930,8993.0,Patient (or patient's spokesperson) refused care,129
+56000,5600.0,Eye,128
+25450,2545.0,Hemorrhoids,127
+14555,1455.5,"Symptoms referable to throat, raw throat - Swelling",127
+12204,1220.4,"Disturbances of sensation - Other disturbances of sense, including smell and taste",127
+28150,2815.0,"Eczema and dermatitis, NOS",125
+13500,1350.0,Discharge from ear,124
+12150,1215.0,"Memory, disturbances of",124
+17001,1700.1,"Symptoms of penis - Pain, aching, soreness, tenderness, painful erection",123
+51200,5120.0,Ankle,123
+22100,2210.0,"Gout, hyperuricemia",123
+34000,3400.0,Prophylactic inoculations,122
+58154,5815.4,"Violence, NOS - Gunshot wound",122
+16604,1660.4,Other urinary dysfunctions - Small volume,119
+21450,2145.0,Other benign neoplasms,118
+14850,1485.0,"Other symptoms referable to the respiratory system, NEC",118
+17152,1715.2,"Symptoms of the scrotum and testes - Swelling, inflammation",117
+15653,1565.3,"Change in abdominal size (stomach size) - Abdominal swelling, NOS",116
+10122,1012.2,Other symptoms of body temperature - Feeling hot,116
+17000,1700.0,Symptoms of penis,114
+16551,1655.1,"Incontinence of urine (enuresis) - Involuntary urination, can't hold urine, dribbling, wetting pants",114
+58300,5830.0,Rape,114
+23200,2320.0,Alcoholism,113
+13600,1360.0,Plugged feeling in ear,113
+29600,2960.0,Other and unspecified congenital anomalies,110
+61050,6105.0,For results of cholesterol and triglyceride tests,109
+45181,4518.1,"Detoxification-medical clearance for detox, not otherwise specified exam for detox - Alcohol",108
+45000,4500.0,Tube insertion,108
+20250,2025.0,Fungus infections (mycoses),107
+26100,2610.0,Bronchitis,106
+20200,2020.0,Sexually transmitted diseases,105
+12602,1260.2,Abnormal pulsations and palpitations - Decreased heartbeat,105
+18550,1855.0,Other growths of skin,104
+20151,2015.1,Viral diseases - Human immunodeficiency virus (HIV) with or without associated conditions,102
+10503,1050.3,Chest pain and related symptoms (not referable to a specific body system) - Burning sensation in the chest,101
+14301,1430.1,"Breathing problems, NEC - Disorders of respiratory sound, NEC",101
+14801,1480.1,"Disorders of voice - Hoarseness, loss of voice",100
+45180,4518.0,"Detoxification-medical clearance for detox, not otherwise specified exam for detox",99
+16800,1680.0,Other symptoms referable to urinary tract,99
+33450,3345.0,Diagnostic radiology,99
+55250,5525.0,Hip,98
+45100,4510.0,Urinary tract instrumentation and catheterization,98
+16000,1600.0,Other symptoms or changes in bowel function,97
+15800,1580.0,Gastrointestinal bleeding,95
+13102,1310.2,"Discharge from eye - Tearing, watering (lacrimation)",95
+15750,1575.0,Difficulty eating,95
+26751,2675.1,"Other diseases of digestive system, NEC - Dental abscess",94
+16102,1610.2,"Symptoms of liver, gallbladder, and biliary tract - Jaundice",93
+12070,1207.0,"Symptoms of head, NEC",93
+14556,1455.6,"Symptoms referable to throat, raw throat - Lump or mass",92
+14100,1410.0,Sinus problems,92
+17750,1775.0,Pelvic symptoms,92
+11355,1135.5,Disturbances of sleep - Apnea,91
+19250,1925.0,Knee symptoms,91
+13051,1305.1,Vision dysfunctions - Blindness and half vision,91
+18402,1840.2,"Infections of skin, NOS - Infection of skin of arm, hand, or finger",90
+44250,4425.0,Chemotherapy,90
+50050,5005.0,"Head and face,",89
+20100,2010.0,Streptococcal infection,89
+26350,2635.0,Hay fever,89
+10650,1065.0,"Tumor or mass, site unspecified",88
+89990,8999.0,Illegible entry,88
+22550,2255.0,Other diseases of blood and blood-forming organs,86
+13401,1340.1,"Symptoms of eyelids - Infection, inflammation, swelling",86
+21050,2105.0,"Cancer, respiratory tract",85
+33150,3315.0,Other blood test,85
+13053,1305.3,Vision dysfunctions - Extraneous vision,84
+45182,4518.2,"Detoxification-medical clearance for detox, not otherwise specified exam for detox - Drug",84
+15104,1510.4,"Symptoms referable to mouth - Ulcer, sore",84
+21350,2135.0,"Hodgkin's disease, lymphomas, leukemias",84
+13453,1345.3,Hearing dysfunctions - Extraneous hearing,83
+15011,1501.1,"Symptoms of the jaw, NOS - Swelling",82
+20310,2031.0,"Sepsis, septicemia",82
+47350,4735.0,Legal problems,81
+23600,2360.0,Epilepsy,81
+10850,1085.0,"General or unspecified nonviral infection - Code also symptoms of specified joint (hip, shoulder,",81
+21000,2100.0,"Cancer, gastrointestinal tract",81
+15652,1565.2,Change in abdominal size (stomach size) - Mass or tumor,79
+19050,1905.0,Back symptoms,78
+15850,1585.0,Flatulence,77
+12751,1275.1,Symptoms of lymph glands (or nodes) - Swollen or enlarged glands,76
+15153,1515.3,"Symptoms referable to tongue - Inflammation, infection, swelling",75
+15150,1515.0,Symptoms referable to tongue,75
+52150,5215.0,Trunk area,75
+59200,5920.0,Adverse effects of environment,74
+56050,5605.0,Nose,74
+34001,3400.1,Prophylactic inoculations - COVID-19 immunization,74
+27100,2710.0,Diseases of the male genital organs,73
+57200,5720.0,"Burn, site unspecified",72
+20300,2030.0,Parasitic diseases,72
+13200,1320.0,Abnormal sensations of the eye,71
+50150,5015.0,"Trunk area, except spinal column",71
+17551,1755.1,Uterine and vaginal bleeding - Intermenstrual bleeding (metrorrhagia),71
+10603,1060.3,"Pain and related symptoms, NEC - Stiffness, site unspecified",71
+50450,5045.0,Hand and fingers,70
+12802,1280.2,"Other symptoms referable to the cardiovascular/lymphatic system, NEC (Blocked blood vessel, - Pallor, paleness",69
+13151,1315.1,Eye infection and inflammation - Pinkeye,69
+41100,4110.0,Injections,69
+19000,1900.0,Neck symptoms,69
+14554,1455.4,"Symptoms referable to throat, raw throat - Irritation, scratch, tickle, itch",69
+16701,1670.1,Symptoms of the kidneys - Pain,68
+54100,5410.0,Eye,68
+45290,4529.0,"Internal prosthetic devices (fit, adjust, remove)",68
+53200,5320.0,Upper extremity,67
+10500,1050.0,Chest pain and related symptoms (not referable to a specific body system),67
+53150,5315.0,Lower extremity,67
+13501,1350.1,Discharge from ear - Bleeding,67
+57050,5705.0,"Head, neck, and face (includes eyes)",66
+13203,1320.3,"Burning, stinging",66
+18601,1860.1,Skin rash - Diaper rash,65
+10353,1035.3,Symptoms of fluid abnormalities - Excessive thirst,65
+19400,1940.0,Shoulder symptoms,65
+65000,6500.0,"For results of EKG, Holter monitor review (anything under 33500 and 33550)",64
+45450,4545.0,"Dressing, bandage - application, change, packing",64
+45400,4540.0,"Cast, splint - application, removal",63
+11501,1150.1,"Abnormal drug usage - Substance abuse, no additional details",63
+58420,5842.0,"Altered level of consciousness, NOS",63
+51300,5130.0,"Sprain or strain, other and unspecified",63
+11150,1115.0,Anger,63
+89970,8997.0,"Entry of ""none"" or ""no complaint""",62
+27300,2730.0,Other diseases of female reproductive system,62
+47100,4710.0,Parent-child problems,62
+12800,1280.0,"Other symptoms referable to the cardiovascular/lymphatic system, NEC (Blocked blood vessel,",62
+53250,5325.0,"Puncture wound, site unspecified",61
+13054,1305.4,Vision dysfunctions - Double vision (diplopia),61
+14600,1460.0,Symptoms referable to tonsils,60
+45200,4520.0,Minor surgery (see definition of minor vs major surgery),60
+17910,1791.0,Postpartum problems,60
+44050,4405.0,Respiratory therapy,60
+14500,1450.0,General viral infection,59
+47150,4715.0,Other problems of family relationship,59
+10121,1012.1,Other symptoms of body temperature - Feeling cold,59
+23550,2355.0,Parkinson's disease (paralysis agitans),59
+26360,2636.0,Personal history of COVID-19,59
+18300,1830.0,Acne or pimples,58
+71001,7100.1,Physical examination required for school or employment - Physical examination required for employment,58
+18701,1870.1,"Skin irritations, NEC - Pain",58
+23500,2350.0,Multiple sclerosis,58
+10803,1080.3,"General symptoms of infants (under 1 year of age), NEC - Feeding problem, eating difficulty",57
+18950,1895.0,Navel problems,57
+57100,5710.0,Trunk area,57
+42000,4200.0,Preoperative visit for specified and unspecified types of surgery,56
+11350,1135.0,Disturbances of sleep,56
+17401,1740.1,Irregularity of menstrual flow - Excessively heavy (menorrhagia),56
+21150,2115.0,"Cancer, breast",56
+45210,4521.0,Major surgery,56
+10751,1075.1,Symptoms of growth and developmental disorders - Lack of growth,55
+12700,1270.0,Other symptoms of the heart,55
+14102,1410.2,"Sinus problems - Sinus inflammation, infection",53
+24000,2400.0,Inflammatory diseases of the eye,53
+26750,2675.0,"Other diseases of digestive system, NEC",53
+16650,1665.0,Symptoms of bladder,53
+21250,2125.0,"Cancer, male genital tract",53
+45650,4565.0,"Transplants, NOS",52
+11303,1130.3,Behavioral disturbances - Hysterical behavior,52
+17452,1745.2,"Menstrual symptoms, other and unspecified - Painful menstruation (dysmenorrhea)",51
+18100,1810.0,Other symptoms referable to breast,50
+50300,5030.0,Foot and toes,49
+45070,4507.0,"IV therapy, infusion",49
+26550,2655.0,"Appendicitis, all types",49
+64000,6400.0,For radiological findings,49
+58000,5800.0,Late effects of an old injury,46
+33200,3320.0,Blood pressure test,46
+17752,1775.2,Pelvic symptoms - Pressure or dropping sensation,46
+47020,4702.0,Problem with access to medical care,45
+14700,1470.0,Abnormalities of sputum or phlegm,45
+34150,3415.0,"Exposure to bodily fluids of another person, NOS",44
+18852,1885.2,Symptoms referable to nails - Ingrown,44
+24500,2450.0,Otitis media,44
+16651,1665.1,Symptoms of bladder - Pain,43
+58151,5815.1,"Violence, NOS - Child abuse or neglect",43
+13400,1340.0,Symptoms of eyelids,43
+17002,1700.2,"Symptoms of penis - Infection, inflammation, swelling",42
+11301,1130.1,Behavioral disturbances - Antisocial behavior,42
+18850,1885.0,Symptoms referable to nails,42
+12803,1280.3,"Other symptoms referable to the cardiovascular/lymphatic system, NEC (Blocked blood vessel, - Flushed, blushing",42
+15103,1510.3,Symptoms referable to mouth - Dryness,42
+18050,1805.0,Lump or mass of breast,41
+17403,1740.3,"Irregularity of menstrual flow - Abnormal material, including clots",41
+11250,1125.0,Restlessness,41
+17950,1795.0,Other symptoms referable to the female reproductive system,40
+18802,1880.2,"Other symptoms referable to skin - Dryness, peeling, scaliness, roughness",40
+16702,1670.2,Symptoms of the kidneys - Infection,40
+14053,1405.3,Other symptoms of nose - Inflammation and swelling,39
+58301,5830.1,Rape - Sexual abuse,39
+50250,5025.0,Ankle,38
+26752,2675.2,"Other diseases of digestive system, NEC - Dental cavities",38
+16652,1665.2,Symptoms of bladder - Infection,37
+17450,1745.0,"Menstrual symptoms, other and unspecified",37
+15102,1510.2,Symptoms referable to mouth - Bleeding,37
+17100,1710.0,Symptoms of prostate,37
+13103,1310.3,"Discharge from eye - Pus, matter, white discharge, matted",36
+15002,1500.2,Symptoms of teeth and gums - Gum pain,36
+29050,2905.0,Nonarticular rheumatism,36
+50100,5010.0,Spinal column,36
+23150,2315.0,Personality and character disorders,36
+57500,5750.0,"Sunburn, windburn",35
+50400,5040.0,Wrist,35
+62000,6200.0,For results of urine tests,35
+23301,2330.1,Other and unspecified mental disorders - Attention deficit disorder (ADD),35
+19150,1915.0,Hip symptoms,34
+21100,2110.0,"Cancer, skin and subcutaneous tissues",34
+45350,4535.0,Corrective appliances,34
+16603,1660.3,Other urinary dysfunctions - Large volume,33
+13250,1325.0,Abnormal eye movements,33
+51150,5115.0,Knee,33
+51050,5105.0,"Cervical spine, neck",32
+10600,1060.0,"Pain and related symptoms, NEC",32
+21260,2126.0,Cancer of urinary tract,32
+59000,5900.0,Unintentional poisoning,31
+12200,1220.0,Disturbances of sensation,31
+47250,4725.0,Occupational problems,31
+16004,1600.4,Other symptoms or changes in bowel function - Incontinence of stool,31
+15700,1570.0,"Appetite, abnormal",31
+19300,1930.0,Ankle symptoms,30
+35100,3510.0,Contraceptive device,30
+29800,2980.0,Prematurity,30
+21200,2120.0,"Cancer, female genital tract",30
+17701,1770.1,"Vulvar disorders - Itching and irritation, swelling",29
+16100,1610.0,"Symptoms of liver, gallbladder, and biliary tract",29
+16602,1660.2,Other urinary dysfunctions - Hesitancy,29
+18900,1890.0,Symptoms referable to hair and scalp,29
+24150,2415.0,Glaucoma,29
+24200,2420.0,Other diseases of the eye,29
+25400,2540.0,Varicose veins,28
+19550,1955.0,Wrist symptoms,28
+47000,4700.0,Economic problem,28
+19750,1975.0,Musculoskeletal deformities,28
+12801,1280.1,"Other symptoms referable to the cardiovascular/lymphatic system, NEC (Blocked blood vessel, - Poor circulation",27
+17353,1735.3,Irregularity of menstrual interval - Unpredictable,27
+59001,5900.1,Unintentional poisoning - Food poisoning,27
+27250,2725.0,"Cervicitis, vaginitis",26
+44000,4400.0,Physical medicine and rehabilitation,26
+44010,4401.0,Cardiopulmonary resuscitation (CPR),25
+19650,1965.0,Symptoms of unspecified muscles,25
+15151,1515.1,Symptoms referable to tongue - Pain,25
+14851,1485.1,"Other symptoms referable to the respiratory system, NEC - Lung pain",25
+13150,1315.0,Eye infection and inflammation,25
+50500,5050.0,"Fracture, other and unspecified",25
+13404,1340.4,Symptoms of eyelids - Abnormal movement,25
+47050,4705.0,Marital problems,25
+31050,3105.0,Well baby examination (any child under 1 year of age),24
+27150,2715.0,Fibrocystic and other diseases of breast,24
+13101,1310.1,Discharge from eye - Bleeding,24
+13351,1335.1,"Other and unspecified symptoms referable to the eye, NEC - Contact lens problems",24
+16700,1670.0,Symptoms of the kidneys,24
+17150,1715.0,Symptoms of the scrotum and testes,24
+15400,1540.0,Gastrointestinal infection,24
+14800,1480.0,Disorders of voice,24
+15010,1501.0,"Symptoms of the jaw, NOS",23
+23100,2310.0,Neuroses,23
+21400,2140.0,Fibroids and other benign uterine neoplasms,23
+16400,1640.0,Abnormalities of urine,22
+17200,1720.0,Other symptoms of male reproductive system,22
+19100,1910.0,Low back symptoms,22
+19500,1950.0,Elbow symptoms,22
+10802,1080.2,"General symptoms of infants (under 1 year of age), NEC - Regurgitation, spitting up",22
+20050,2005.0,Intestinal infectious diseases,22
+16050,1605.0,Symptoms referable to anus-rectum,21
+17003,1700.3,"Symptoms of penis - Lumps, bumps, growths, warts",21
+15701,1570.1,"Appetite, abnormal - Excessive appetite",21
+51100,5110.0,Back,21
+10123,1012.3,Other symptoms of body temperature - Feeling hot and cold,21
+17502,1750.2,Menopausal symptoms - Vasomotor symptoms-hot flashes,20
+10651,1065.1,"Tumor or mass, site unspecified - Internal mass, NOS",20
+22010,2201.0,Diabetic skin ulcer (wound check),20
+15650,1565.0,Change in abdominal size (stomach size),20
+12650,1265.0,Heart pain,20
+17300,1730.0,Absence of menstruation (amenorrhea),20
+24100,2410.0,Cataract,20
+16001,1600.1,Other symptoms or changes in bowel function - Discharge in stools,20
+18250,1825.0,Symptoms of sexual dysfunction,20
+32150,3215.0,"Postpartum examination, routine",20
+10750,1075.0,Symptoms of growth and developmental disorders,20
+47200,4720.0,Educational problems,19
+11200,1120.0,Problems with identity and self-esteem,19
+17153,1715.3,"Symptoms of the scrotum and testes - Growths, warts, lumps, bumps",19
+28200,2820.0,Psoriasis,19
+27360,2736.0,"Other diseases of the genitourinary system, NEC",18
+16101,1610.1,"Symptoms of liver, gallbladder, and biliary tract - Pain",18
+24550,2455.0,Other diseases of the ear,18
+16053,1605.3,Symptoms referable to anus-rectum - Swelling or mass,18
+15051,1505.1,"Symptoms referable to lips - Cracked, bleeding, dry, chapped",18
+33100,3310.0,Glucose level determination (Hgb A1C-GLYCOSOLATED HEMOBLOBIN),17
+25050,2505.0,Hypertension with involvement of target organs,17
+58152,5815.2,"Violence, NOS - Battered spouse",17
+44150,4415.0,Radiation therapy,17
+10800,1080.0,"General symptoms of infants (under 1 year of age), NEC",17
+29500,2950.0,Congenital anomalies of heart and circulatory system,16
+58380,5838.0,Drowning,16
+15003,1500.3,Symptoms of teeth and gums - Bleeding gums,16
+23250,2325.0,Mental retardation,16
+27000,2700.0,Cystitis,16
+10451,1045.1,Weight loss - Recent weight loss,16
+63000,6300.0,For cytology findings,16
+18401,1840.1,"Infections of skin, NOS - Infection of skin of head or neck area",15
+33140,3314.0,Human immunodeficiency virus (HIV) test,15
+26200,2620.0,Emphysema,15
+35050,3505.0,Contraceptive medication,14
+15053,1505.3,Symptoms referable to lips - Cold sore,14
+33500,3350.0,"EKG, ECG, electrocardiogram, exercise stress test, treadmill, stress testing, Holter monitor",14
+13254,1325.4,Abnormal eye movements - Deviation,14
+26050,2605.0,Tonsillitis,14
+46054,4605.4,"Medical Counseling, NOS - Family history of other disease or condition",14
+11603,1160.3,"Psychosexual disorders - Impotence, Erectile dysfunction",13
+13652,1365.2,"Other and unspecified symptoms referable to the ears, NEC - Growths or mass",13
+33703,3370.3,Other and unspecified diagnostic tests - Heart catheterization,13
+47300,4730.0,Social adjustment problems,13
+18901,1890.1,Symptoms referable to hair and scalp - Too little hair,13
+51250,5125.0,Wrist,12
+34090,3409.0,Exposure to human immunodeficiency virus (HIV),12
+18500,1850.0,"Warts, NOS",12
+71310,7131.0,Worker’s comp exam,12
+16054,1605.4,Symptoms referable to anus-rectum - Itching,12
+11305,1130.5,"Behavioral disturbances - Obsessions, compulsion and impulsive",12
+46000,4600.0,Diet and nutritional counseling,12
+53050,5305.0,"Head, neck and facial area",11
+59250,5925.0,"Adverse effects, other and unspecified",11
+44100,4410.0,Psychotherapy,11
+17652,1765.2,Other vaginal symptoms - Infection,11
+18904,1890.4,Symptoms referable to hair and scalp - Itching,11
+13300,1330.0,Abnormal appearance of eyes,11
+18853,1885.3,"Symptoms referable to nails - Brittle, breaking, splitting, cracked, ridged",11
+13651,1365.1,"Other and unspecified symptoms referable to the ears, NEC - Itching",11
+15052,1505.2,Symptoms referable to lips - Abnormal color,11
+46051,4605.1,"Medical Counseling, NOS - Family history of cardiovascular disease",11
+19700,1970.0,Symptoms of unspecified joints,11
+13452,1345.2,Hearing dysfunctions - Heightened or acute hearing,11
+17703,1770.3,"Vulvar disorders - Growth, wart, cyst, ulcer, sore",10
+13403,1340.3,Symptoms of eyelids - Mass or growth,10
+15154,1515.4,"Symptoms referable to tongue - Abnormal appearance, color, ridges, coated",10
+59160,5916.0,Alcohol poisoning,10
+17700,1770.0,Vulvar disorders,10
+59210,5921.0,Adverse effects of second-hand smoke,10
+25300,2530.0,Atherosclerosis,10
+56160,5616.0,Respiratory tract,9
+13450,1345.0,Hearing dysfunctions,9
+53100,5310.0,Trunk area,9
+35000,3500.0,"Family Planning, NOS",9
+33300,3330.0,Diagnostic endoscopies (to schedule one of these 46050),9
+32300,3230.0,Eye examination,9
+33050,3305.0,Skin immunity test,9
+18101,1810.1,Other symptoms referable to breast - Bleeding or discharge from nipple or breast,9
+18851,1885.1,Symptoms referable to nails - Infected,8
+14553,1455.3,"Symptoms referable to throat, raw throat - Infection",8
+11353,1135.3,Disturbances of sleep - Nightmares,8
+58350,5835.0,Dead on arrival (DOA),8
+58390,5839.0,Cardiopulmonary arrest,8
+33250,3325.0,Urine test,8
+13253,1325.3,Abnormal eye movements - Pupils unequal,8
+26370,2637.0,"Post COVID-19 condition, unspecified",8
+26301,2630.1,Pneumonia - Pneumonia due to SARS-associated coronavirus (added in 2020),8
+41000,4100.0,Allergy medication,7
+66000,6600.0,"For results of skin tests (ppd results, results for allergy testing)",7
+17702,1770.2,"Vulvar disorders - Mass, lump",7
+89910,8991.0,Patient unable to speak English,7
+18450,1845.0,Symptoms of skin moles,7
+18102,1810.2,Other symptoms referable to breast - Postpartum problems,7
+11600,1160.0,Psychosexual disorders,7
+71003,7100.3,Physical examination required for school or employment - Physical examination required for school,7
+15012,1501.2,"Symptoms of the jaw, NOS - Lump or mass",7
+14052,1405.2,Other symptoms of nose - Sore in nose,7
+17553,1755.3,"Uterine and vaginal bleeding - Postcoital bleeding, female",7
+31030,3103.0,Encounter for screening for COVID-19,7
+10452,1045.2,Weight loss - Underweight,7
+27200,2720.0,Pelvic inflammatory disease (PID),7
+58360,5836.0,Respiratory arrest,6
+15152,1515.2,Symptoms referable to tongue - Bleeding,6
+26755,2675.5,"Other diseases of digestive system, NEC - Temporomandibular joint (TMJ) pain, Temporomandibular joint (TMJ) syndrome",6
+10660,1066.0,"Lesion, internal NOS (excludes brain and skin)",6
+12202,1220.2,Disturbances of sensation - Increased sensation (hyperesthesia),6
+32250,3225.0,Gynecological examination,6
+14054,1405.4,Other symptoms of nose - Problem with appearance of nose,6
+14702,1470.2,Abnormalities of sputum or phlegm - Pus in sputum,6
+10120,1012.0,Other symptoms of body temperature,6
+21500,2150.0,Neoplasm of uncertain nature,6
+32350,3235.0,Heart examination,5
+17154,1715.4,"Symptoms of the scrotum and testes - Itching, jock itch",5
+29550,2955.0,Undescended testicles,5
+35250,3525.0,Sterilization and sterilization reversal to be performed (at this visit),5
+28050,2805.0,Impetigo,5
+24050,2405.0,Refractive error,5
+13402,1340.2,Symptoms of eyelids - Itching,5
+13502,1350.2,"Discharge from ear - Pus (purulent drainage), Otorrhea",5
+45300,4530.0,"External prosthetic devices, artificial body parts (fit, adjust, remove)",5
+16552,1655.2,Incontinence of urine (enuresis) - Bedwetting,5
+16451,1645.1,"Frequency and urgency of urination - Excessive urination, night (nocturia)",5
+26753,2675.3,"Other diseases of digestive system, NEC - Canker sore",4
+17500,1750.0,Menopausal symptoms,4
+16002,1600.2,Other symptoms or changes in bowel function - Worms,4
+12351,1235.1,"Disorders of speech, speech disturbance - Stuttering, stammering",4
+71350,7135.0,Premarital examination,4
+16703,1670.3,Symptoms of the kidneys - Mass,4
+11230,1123.0,Transgender,4
+13303,1330.3,"Abnormal appearance of eyes - Cloudy, dull, hazy appearance , cloudy capsule",4
+59352,5935.2,"Systemic inflammatory response syndrome (SIRS), unspecified - Severe sepsis",4
+33111,3311.1,SARS-CoV-2 (Coronavirus disease [COVID-19]) test (added in 2020) - SARS-CoV-2 (Coronavirus disease [COVID-19]) antibody test (added in 2020),4
+18150,1815.0,Symptoms of infertility,4
+71000,7100.0,Physical examination required for school or employment,3
+11354,1135.4,Disturbances of sleep - Sleepwalking,3
+45150,4515.0,Fitting glasses and contact lenses,3
+16402,1640.2,Abnormalities of urine - Pus in urine,3
+14852,1485.2,"Other symptoms referable to the respiratory system, NEC - Lung infection",3
+12101,1210.1,"Headache, pain in head - Tension headache",3
+17350,1735.0,Irregularity of menstrual interval,3
+29900,2990.0,All other perinatal conditions,3
+35150,3515.0,Counseling and examinations for pregnancy interruption,3
+13503,1350.3,Discharge from ear - Swimmer's ear,3
+16550,1655.0,Incontinence of urine (enuresis),3
+18903,1890.3,"Symptoms referable to hair and scalp - Dryness, flaky scalp, dry scalp",3
+12752,1275.2,Symptoms of lymph glands (or nodes) - Sore glands,3
+46040,4604.0,Human immunodeficiency virus (HIV) counseling,3
+45652,4565.2,"Transplants, NOS - Rejection",3
+17351,1735.1,Irregularity of menstrual interval - Frequent,3
+17654,1765.4,Other vaginal symptoms - Vaginal dryness,3
+28100,2810.0,Seborrheic dermatitis,3
+33650,3365.0,Pap smear,2
+33350,3335.0,"Biopsies, so stated",2
+11605,1160.5,"Psychosexual disorders - Masturbation excessive, concerns about",2
+13252,1325.2,Abnormal eye movements - Cross-eyed,2
+33701,3370.1,Other and unspecified diagnostic tests - Glaucoma test,2
+12750,1275.0,Symptoms of lymph glands (or nodes),2
+19751,1975.1,"Musculoskeletal deformities - Bowlegged, knock-kneed",2
+13251,1325.1,Abnormal eye movements - Abnormal retraction,2
+26330,2633.0,Vaping-related disorder (added in 2020),2
+35200,3520.0,Abortion to be performed (at this visit),2
+33704,3370.4,Other and unspecified diagnostic tests - Other cultures,2
+18200,1820.0,Hormone deficiency or problem,2
+46052,4605.2,"Medical Counseling, NOS - Family history of cancer",2
+17402,1740.2,Irregularity of menstrual flow - Scanty flow (oligomenorrhea),2
+19752,1975.2,Musculoskeletal deformities - Posture problems,2
+11651,1165.1,"Other symptoms or problems relating to psychological and mental disorders, NEC - Nail biting",2
+45651,4565.1,"Transplants, NOS - Complication",2
+58153,5815.3,"Violence, NOS - Elder abuse",2
+33702,3370.2,Other and unspecified diagnostic tests - Throat culture,2
+18103,1810.3,Other symptoms referable to breast - Problems with shape or size,1
+13204,1320.4,Strain,1
+17552,1755.2,Uterine and vaginal bleeding - Postmenopausal bleeding,1
+16653,1665.3,Symptoms of bladder - Mass,1
+13550,1355.0,"Earache, or ear infection",1
+45500,4550.0,"Irrigation, lavage",1
+13352,1335.2,"Other and unspecified symptoms referable to the eye, NEC - Allergy",1
+20160,2016.0,"Coronavirus infection, unspecified (added in 2020)",1
+18452,1845.2,Symptoms of skin moles - Bleeding mole,1
+11601,1160.1,"Psychosexual disorders - Frigidity, loss of sex drive, lack of response, lack of libido",1
+13302,1330.2,Abnormal appearance of eyes - Protrusion (exophthalmos),1
+17102,1710.2,Symptoms of prostate - Infection,1
+10752,1075.2,Symptoms of growth and developmental disorders - Excessive growth,1
+71004,7100.4,Physical examination required for school or employment - Physical examination for extracurricular activities,1
+11606,1160.6,"Psychosexual disorders - Orgasm, problem with",1
+25000,2500.0,Rheumatic fever and chronic rheumatic heart disease,1
+59350,5935.0,"Systemic inflammatory response syndrome (SIRS), unspecified",1
+18451,1845.1,Symptoms of skin moles - Change in size or color,1
+10960,1096.0,"Dyslexia, NOS",1
+17101,1710.1,Symptoms of prostate - Swelling,1
+20152,2015.2,Viral diseases - Hemorrhagic fevers,1
+17352,1735.2,Irregularity of menstrual interval - Infrequent,1
+18803,1880.3,Other symptoms referable to skin - Wrinkles,1
+46053,4605.3,"Medical Counseling, NOS - Family history of diabetes",1
+26754,2675.4,"Other diseases of digestive system, NEC - Stomatitis",1
+71250,7125.0,Insurance examination,1
+45560,4556.0,"Cosmetic injection, NOS",1
+17753,1775.3,"Pelvic symptoms - Infection, inflammation",1

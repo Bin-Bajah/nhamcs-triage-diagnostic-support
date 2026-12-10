@@ -1,0 +1,5 @@
+params,mean_f1_macro
+"{""max_depth"": null, ""min_samples_leaf"": 1}",0.3646672532228064
+"{""max_depth"": null, ""min_samples_leaf"": 5}",0.31839917174901516
+"{""max_depth"": 20, ""min_samples_leaf"": 1}",0.27824401783990477
+"{""max_depth"": 20, ""min_samples_leaf"": 5}",0.2652828097267308

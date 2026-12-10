@@ -1,0 +1,433 @@
+alpha,group,n,coverage,feature_set,model
+0.05,Circulatory system,551,0.9147,A,SVM
+0.05,Digestive system,916,0.9705,A,SVM
+0.05,Ear,181,0.8177,A,SVM
+0.05,"Endocrine, nutritional and metabolic",232,0.6552,A,SVM
+0.05,Factors influencing health status,768,0.8503,A,SVM
+0.05,Genitourinary system,772,0.9417,A,SVM
+0.05,Infectious and parasitic diseases,386,0.8808,A,SVM
+0.05,Injury and poisoning,2693,0.9922,A,SVM
+0.05,Mental and behavioural disorders,900,0.9367,A,SVM
+0.05,Musculoskeletal system,1034,0.972,A,SVM
+0.05,Nervous system,254,0.811,A,SVM
+0.05,Other,436,0.6101,A,SVM
+0.05,Pregnancy and childbirth,296,0.9054,A,SVM
+0.05,Respiratory system,1119,0.983,A,SVM
+0.05,Skin and subcutaneous tissue,494,0.9352,A,SVM
+0.05,Symptoms and signs not elsewhere classified,3565,0.9986,A,SVM
+0.1,Circulatory system,551,0.824,A,SVM
+0.1,Digestive system,916,0.9258,A,SVM
+0.1,Ear,181,0.7182,A,SVM
+0.1,"Endocrine, nutritional and metabolic",232,0.3793,A,SVM
+0.1,Factors influencing health status,768,0.5534,A,SVM
+0.1,Genitourinary system,772,0.8459,A,SVM
+0.1,Infectious and parasitic diseases,386,0.6425,A,SVM
+0.1,Injury and poisoning,2693,0.9851,A,SVM
+0.1,Mental and behavioural disorders,900,0.8889,A,SVM
+0.1,Musculoskeletal system,1034,0.9178,A,SVM
+0.1,Nervous system,254,0.5709,A,SVM
+0.1,Other,436,0.3578,A,SVM
+0.1,Pregnancy and childbirth,296,0.8007,A,SVM
+0.1,Respiratory system,1119,0.9607,A,SVM
+0.1,Skin and subcutaneous tissue,494,0.8421,A,SVM
+0.1,Symptoms and signs not elsewhere classified,3565,0.993,A,SVM
+0.2,Circulatory system,551,0.5771,A,SVM
+0.2,Digestive system,916,0.7969,A,SVM
+0.2,Ear,181,0.6906,A,SVM
+0.2,"Endocrine, nutritional and metabolic",232,0.2586,A,SVM
+0.2,Factors influencing health status,768,0.2721,A,SVM
+0.2,Genitourinary system,772,0.5984,A,SVM
+0.2,Infectious and parasitic diseases,386,0.3005,A,SVM
+0.2,Injury and poisoning,2693,0.9491,A,SVM
+0.2,Mental and behavioural disorders,900,0.8256,A,SVM
+0.2,Musculoskeletal system,1034,0.8133,A,SVM
+0.2,Nervous system,254,0.3504,A,SVM
+0.2,Other,436,0.3028,A,SVM
+0.2,Pregnancy and childbirth,296,0.6858,A,SVM
+0.2,Respiratory system,1119,0.8794,A,SVM
+0.2,Skin and subcutaneous tissue,494,0.6903,A,SVM
+0.2,Symptoms and signs not elsewhere classified,3565,0.9647,A,SVM
+0.05,Circulatory system,551,0.9056,A,MLP
+0.05,Digestive system,916,0.9531,A,MLP
+0.05,Ear,181,0.9116,A,MLP
+0.05,"Endocrine, nutritional and metabolic",232,0.8362,A,MLP
+0.05,Factors influencing health status,768,0.7695,A,MLP
+0.05,Genitourinary system,772,0.921,A,MLP
+0.05,Infectious and parasitic diseases,386,0.8912,A,MLP
+0.05,Injury and poisoning,2693,0.9877,A,MLP
+0.05,Mental and behavioural disorders,900,0.9489,A,MLP
+0.05,Musculoskeletal system,1034,0.9787,A,MLP
+0.05,Nervous system,254,0.7913,A,MLP
+0.05,Other,436,0.672,A,MLP
+0.05,Pregnancy and childbirth,296,0.9392,A,MLP
+0.05,Respiratory system,1119,0.9669,A,MLP
+0.05,Skin and subcutaneous tissue,494,0.9494,A,MLP
+0.05,Symptoms and signs not elsewhere classified,3565,0.9972,A,MLP
+0.1,Circulatory system,551,0.8221,A,MLP
+0.1,Digestive system,916,0.9105,A,MLP
+0.1,Ear,181,0.8287,A,MLP
+0.1,"Endocrine, nutritional and metabolic",232,0.5862,A,MLP
+0.1,Factors influencing health status,768,0.5742,A,MLP
+0.1,Genitourinary system,772,0.8484,A,MLP
+0.1,Infectious and parasitic diseases,386,0.7047,A,MLP
+0.1,Injury and poisoning,2693,0.9651,A,MLP
+0.1,Mental and behavioural disorders,900,0.9033,A,MLP
+0.1,Musculoskeletal system,1034,0.9255,A,MLP
+0.1,Nervous system,254,0.6417,A,MLP
+0.1,Other,436,0.4839,A,MLP
+0.1,Pregnancy and childbirth,296,0.8784,A,MLP
+0.1,Respiratory system,1119,0.9285,A,MLP
+0.1,Skin and subcutaneous tissue,494,0.8968,A,MLP
+0.1,Symptoms and signs not elsewhere classified,3565,0.9829,A,MLP
+0.2,Circulatory system,551,0.5953,A,MLP
+0.2,Digestive system,916,0.8133,A,MLP
+0.2,Ear,181,0.7072,A,MLP
+0.2,"Endocrine, nutritional and metabolic",232,0.3147,A,MLP
+0.2,Factors influencing health status,768,0.3737,A,MLP
+0.2,Genitourinary system,772,0.6917,A,MLP
+0.2,Infectious and parasitic diseases,386,0.2953,A,MLP
+0.2,Injury and poisoning,2693,0.9187,A,MLP
+0.2,Mental and behavioural disorders,900,0.8456,A,MLP
+0.2,Musculoskeletal system,1034,0.8114,A,MLP
+0.2,Nervous system,254,0.5079,A,MLP
+0.2,Other,436,0.3326,A,MLP
+0.2,Pregnancy and childbirth,296,0.7601,A,MLP
+0.2,Respiratory system,1119,0.8677,A,MLP
+0.2,Skin and subcutaneous tissue,494,0.7591,A,MLP
+0.2,Symptoms and signs not elsewhere classified,3565,0.9288,A,MLP
+0.05,Circulatory system,551,0.8984,A,XGB
+0.05,Digestive system,916,0.9694,A,XGB
+0.05,Ear,181,0.9061,A,XGB
+0.05,"Endocrine, nutritional and metabolic",232,0.7155,A,XGB
+0.05,Factors influencing health status,768,0.7669,A,XGB
+0.05,Genitourinary system,772,0.921,A,XGB
+0.05,Infectious and parasitic diseases,386,0.7668,A,XGB
+0.05,Injury and poisoning,2693,0.9978,A,XGB
+0.05,Mental and behavioural disorders,900,0.94,A,XGB
+0.05,Musculoskeletal system,1034,0.9768,A,XGB
+0.05,Nervous system,254,0.752,A,XGB
+0.05,Other,436,0.5917,A,XGB
+0.05,Pregnancy and childbirth,296,0.9696,A,XGB
+0.05,Respiratory system,1119,0.9812,A,XGB
+0.05,Skin and subcutaneous tissue,494,0.9312,A,XGB
+0.05,Symptoms and signs not elsewhere classified,3565,0.9978,A,XGB
+0.1,Circulatory system,551,0.8185,A,XGB
+0.1,Digestive system,916,0.9105,A,XGB
+0.1,Ear,181,0.8619,A,XGB
+0.1,"Endocrine, nutritional and metabolic",232,0.5,A,XGB
+0.1,Factors influencing health status,768,0.5456,A,XGB
+0.1,Genitourinary system,772,0.8174,A,XGB
+0.1,Infectious and parasitic diseases,386,0.6192,A,XGB
+0.1,Injury and poisoning,2693,0.9918,A,XGB
+0.1,Mental and behavioural disorders,900,0.8889,A,XGB
+0.1,Musculoskeletal system,1034,0.9265,A,XGB
+0.1,Nervous system,254,0.5906,A,XGB
+0.1,Other,436,0.4564,A,XGB
+0.1,Pregnancy and childbirth,296,0.9291,A,XGB
+0.1,Respiratory system,1119,0.9348,A,XGB
+0.1,Skin and subcutaneous tissue,494,0.8239,A,XGB
+0.1,Symptoms and signs not elsewhere classified,3565,0.9927,A,XGB
+0.2,Circulatory system,551,0.559,A,XGB
+0.2,Digestive system,916,0.7871,A,XGB
+0.2,Ear,181,0.7072,A,XGB
+0.2,"Endocrine, nutritional and metabolic",232,0.319,A,XGB
+0.2,Factors influencing health status,768,0.276,A,XGB
+0.2,Genitourinary system,772,0.6192,A,XGB
+0.2,Infectious and parasitic diseases,386,0.3005,A,XGB
+0.2,Injury and poisoning,2693,0.9473,A,XGB
+0.2,Mental and behavioural disorders,900,0.8056,A,XGB
+0.2,Musculoskeletal system,1034,0.7901,A,XGB
+0.2,Nervous system,254,0.5039,A,XGB
+0.2,Other,436,0.3119,A,XGB
+0.2,Pregnancy and childbirth,296,0.7838,A,XGB
+0.2,Respiratory system,1119,0.8731,A,XGB
+0.2,Skin and subcutaneous tissue,494,0.6559,A,XGB
+0.2,Symptoms and signs not elsewhere classified,3565,0.9492,A,XGB
+0.05,Circulatory system,551,0.9093,B,SVM
+0.05,Digestive system,916,0.9749,B,SVM
+0.05,Ear,181,0.7624,B,SVM
+0.05,"Endocrine, nutritional and metabolic",232,0.7198,B,SVM
+0.05,Factors influencing health status,768,0.8073,B,SVM
+0.05,Genitourinary system,772,0.9391,B,SVM
+0.05,Infectious and parasitic diseases,386,0.8446,B,SVM
+0.05,Injury and poisoning,2693,0.9911,B,SVM
+0.05,Mental and behavioural disorders,900,0.9578,B,SVM
+0.05,Musculoskeletal system,1034,0.9632,B,SVM
+0.05,Nervous system,254,0.7756,B,SVM
+0.05,Other,436,0.5917,B,SVM
+0.05,Pregnancy and childbirth,296,0.902,B,SVM
+0.05,Respiratory system,1119,0.983,B,SVM
+0.05,Skin and subcutaneous tissue,494,0.9372,B,SVM
+0.05,Symptoms and signs not elsewhere classified,3565,0.9994,B,SVM
+0.1,Circulatory system,551,0.8584,B,SVM
+0.1,Digestive system,916,0.9258,B,SVM
+0.1,Ear,181,0.6961,B,SVM
+0.1,"Endocrine, nutritional and metabolic",232,0.444,B,SVM
+0.1,Factors influencing health status,768,0.6003,B,SVM
+0.1,Genitourinary system,772,0.8355,B,SVM
+0.1,Infectious and parasitic diseases,386,0.6503,B,SVM
+0.1,Injury and poisoning,2693,0.9829,B,SVM
+0.1,Mental and behavioural disorders,900,0.9244,B,SVM
+0.1,Musculoskeletal system,1034,0.913,B,SVM
+0.1,Nervous system,254,0.5709,B,SVM
+0.1,Other,436,0.3945,B,SVM
+0.1,Pregnancy and childbirth,296,0.8041,B,SVM
+0.1,Respiratory system,1119,0.9491,B,SVM
+0.1,Skin and subcutaneous tissue,494,0.8279,B,SVM
+0.1,Symptoms and signs not elsewhere classified,3565,0.9958,B,SVM
+0.2,Circulatory system,551,0.6552,B,SVM
+0.2,Digestive system,916,0.7751,B,SVM
+0.2,Ear,181,0.6298,B,SVM
+0.2,"Endocrine, nutritional and metabolic",232,0.2802,B,SVM
+0.2,Factors influencing health status,768,0.2995,B,SVM
+0.2,Genitourinary system,772,0.5946,B,SVM
+0.2,Infectious and parasitic diseases,386,0.3316,B,SVM
+0.2,Injury and poisoning,2693,0.941,B,SVM
+0.2,Mental and behavioural disorders,900,0.8411,B,SVM
+0.2,Musculoskeletal system,1034,0.7911,B,SVM
+0.2,Nervous system,254,0.315,B,SVM
+0.2,Other,436,0.2798,B,SVM
+0.2,Pregnancy and childbirth,296,0.6791,B,SVM
+0.2,Respiratory system,1119,0.8838,B,SVM
+0.2,Skin and subcutaneous tissue,494,0.6215,B,SVM
+0.2,Symptoms and signs not elsewhere classified,3565,0.961,B,SVM
+0.05,Circulatory system,551,0.9365,B,MLP
+0.05,Digestive system,916,0.9585,B,MLP
+0.05,Ear,181,0.895,B,MLP
+0.05,"Endocrine, nutritional and metabolic",232,0.7802,B,MLP
+0.05,Factors influencing health status,768,0.7122,B,MLP
+0.05,Genitourinary system,772,0.9028,B,MLP
+0.05,Infectious and parasitic diseases,386,0.8938,B,MLP
+0.05,Injury and poisoning,2693,0.9866,B,MLP
+0.05,Mental and behavioural disorders,900,0.95,B,MLP
+0.05,Musculoskeletal system,1034,0.97,B,MLP
+0.05,Nervous system,254,0.7913,B,MLP
+0.05,Other,436,0.6537,B,MLP
+0.05,Pregnancy and childbirth,296,0.9189,B,MLP
+0.05,Respiratory system,1119,0.9768,B,MLP
+0.05,Skin and subcutaneous tissue,494,0.9211,B,MLP
+0.05,Symptoms and signs not elsewhere classified,3565,0.9966,B,MLP
+0.1,Circulatory system,551,0.8603,B,MLP
+0.1,Digestive system,916,0.9105,B,MLP
+0.1,Ear,181,0.8232,B,MLP
+0.1,"Endocrine, nutritional and metabolic",232,0.5474,B,MLP
+0.1,Factors influencing health status,768,0.5234,B,MLP
+0.1,Genitourinary system,772,0.8135,B,MLP
+0.1,Infectious and parasitic diseases,386,0.7202,B,MLP
+0.1,Injury and poisoning,2693,0.9703,B,MLP
+0.1,Mental and behavioural disorders,900,0.9078,B,MLP
+0.1,Musculoskeletal system,1034,0.9149,B,MLP
+0.1,Nervous system,254,0.622,B,MLP
+0.1,Other,436,0.4862,B,MLP
+0.1,Pregnancy and childbirth,296,0.8649,B,MLP
+0.1,Respiratory system,1119,0.9428,B,MLP
+0.1,Skin and subcutaneous tissue,494,0.8704,B,MLP
+0.1,Symptoms and signs not elsewhere classified,3565,0.9854,B,MLP
+0.2,Circulatory system,551,0.6515,B,MLP
+0.2,Digestive system,916,0.7828,B,MLP
+0.2,Ear,181,0.7403,B,MLP
+0.2,"Endocrine, nutritional and metabolic",232,0.2974,B,MLP
+0.2,Factors influencing health status,768,0.306,B,MLP
+0.2,Genitourinary system,772,0.6347,B,MLP
+0.2,Infectious and parasitic diseases,386,0.342,B,MLP
+0.2,Injury and poisoning,2693,0.9283,B,MLP
+0.2,Mental and behavioural disorders,900,0.8456,B,MLP
+0.2,Musculoskeletal system,1034,0.793,B,MLP
+0.2,Nervous system,254,0.4685,B,MLP
+0.2,Other,436,0.3326,B,MLP
+0.2,Pregnancy and childbirth,296,0.7703,B,MLP
+0.2,Respiratory system,1119,0.8758,B,MLP
+0.2,Skin and subcutaneous tissue,494,0.7206,B,MLP
+0.2,Symptoms and signs not elsewhere classified,3565,0.9313,B,MLP
+0.05,Circulatory system,551,0.9328,B,RF
+0.05,Digestive system,916,0.9705,B,RF
+0.05,Ear,181,0.895,B,RF
+0.05,"Endocrine, nutritional and metabolic",232,0.7414,B,RF
+0.05,Factors influencing health status,768,0.7109,B,RF
+0.05,Genitourinary system,772,0.9262,B,RF
+0.05,Infectious and parasitic diseases,386,0.8238,B,RF
+0.05,Injury and poisoning,2693,0.9948,B,RF
+0.05,Mental and behavioural disorders,900,0.9667,B,RF
+0.05,Musculoskeletal system,1034,0.971,B,RF
+0.05,Nervous system,254,0.7795,B,RF
+0.05,Other,436,0.5963,B,RF
+0.05,Pregnancy and childbirth,296,0.9426,B,RF
+0.05,Respiratory system,1119,0.975,B,RF
+0.05,Skin and subcutaneous tissue,494,0.9393,B,RF
+0.05,Symptoms and signs not elsewhere classified,3565,0.9969,B,RF
+0.1,Circulatory system,551,0.8693,B,RF
+0.1,Digestive system,916,0.9181,B,RF
+0.1,Ear,181,0.8122,B,RF
+0.1,"Endocrine, nutritional and metabolic",232,0.5517,B,RF
+0.1,Factors influencing health status,768,0.5195,B,RF
+0.1,Genitourinary system,772,0.8251,B,RF
+0.1,Infectious and parasitic diseases,386,0.6244,B,RF
+0.1,Injury and poisoning,2693,0.9844,B,RF
+0.1,Mental and behavioural disorders,900,0.9311,B,RF
+0.1,Musculoskeletal system,1034,0.9197,B,RF
+0.1,Nervous system,254,0.5866,B,RF
+0.1,Other,436,0.4037,B,RF
+0.1,Pregnancy and childbirth,296,0.9054,B,RF
+0.1,Respiratory system,1119,0.9508,B,RF
+0.1,Skin and subcutaneous tissue,494,0.8502,B,RF
+0.1,Symptoms and signs not elsewhere classified,3565,0.9927,B,RF
+0.2,Circulatory system,551,0.6897,B,RF
+0.2,Digestive system,916,0.7707,B,RF
+0.2,Ear,181,0.6906,B,RF
+0.2,"Endocrine, nutritional and metabolic",232,0.2284,B,RF
+0.2,Factors influencing health status,768,0.2799,B,RF
+0.2,Genitourinary system,772,0.5946,B,RF
+0.2,Infectious and parasitic diseases,386,0.2383,B,RF
+0.2,Injury and poisoning,2693,0.9402,B,RF
+0.2,Mental and behavioural disorders,900,0.8678,B,RF
+0.2,Musculoskeletal system,1034,0.8056,B,RF
+0.2,Nervous system,254,0.374,B,RF
+0.2,Other,436,0.2592,B,RF
+0.2,Pregnancy and childbirth,296,0.7905,B,RF
+0.2,Respiratory system,1119,0.8874,B,RF
+0.2,Skin and subcutaneous tissue,494,0.6275,B,RF
+0.2,Symptoms and signs not elsewhere classified,3565,0.9585,B,RF
+0.05,Circulatory system,551,0.9165,B,XGB
+0.05,Digestive system,916,0.9541,B,XGB
+0.05,Ear,181,0.9171,B,XGB
+0.05,"Endocrine, nutritional and metabolic",232,0.7414,B,XGB
+0.05,Factors influencing health status,768,0.7409,B,XGB
+0.05,Genitourinary system,772,0.9249,B,XGB
+0.05,Infectious and parasitic diseases,386,0.772,B,XGB
+0.05,Injury and poisoning,2693,0.997,B,XGB
+0.05,Mental and behavioural disorders,900,0.96,B,XGB
+0.05,Musculoskeletal system,1034,0.9642,B,XGB
+0.05,Nervous system,254,0.7402,B,XGB
+0.05,Other,436,0.5459,B,XGB
+0.05,Pregnancy and childbirth,296,0.9628,B,XGB
+0.05,Respiratory system,1119,0.9723,B,XGB
+0.05,Skin and subcutaneous tissue,494,0.9332,B,XGB
+0.05,Symptoms and signs not elsewhere classified,3565,0.9969,B,XGB
+0.1,Circulatory system,551,0.8494,B,XGB
+0.1,Digestive system,916,0.8974,B,XGB
+0.1,Ear,181,0.8398,B,XGB
+0.1,"Endocrine, nutritional and metabolic",232,0.5345,B,XGB
+0.1,Factors influencing health status,768,0.543,B,XGB
+0.1,Genitourinary system,772,0.7953,B,XGB
+0.1,Infectious and parasitic diseases,386,0.6088,B,XGB
+0.1,Injury and poisoning,2693,0.987,B,XGB
+0.1,Mental and behavioural disorders,900,0.9044,B,XGB
+0.1,Musculoskeletal system,1034,0.912,B,XGB
+0.1,Nervous system,254,0.5748,B,XGB
+0.1,Other,436,0.422,B,XGB
+0.1,Pregnancy and childbirth,296,0.9223,B,XGB
+0.1,Respiratory system,1119,0.941,B,XGB
+0.1,Skin and subcutaneous tissue,494,0.8036,B,XGB
+0.1,Symptoms and signs not elsewhere classified,3565,0.9907,B,XGB
+0.2,Circulatory system,551,0.6624,B,XGB
+0.2,Digestive system,916,0.7828,B,XGB
+0.2,Ear,181,0.7293,B,XGB
+0.2,"Endocrine, nutritional and metabolic",232,0.3362,B,XGB
+0.2,Factors influencing health status,768,0.2943,B,XGB
+0.2,Genitourinary system,772,0.6036,B,XGB
+0.2,Infectious and parasitic diseases,386,0.3161,B,XGB
+0.2,Injury and poisoning,2693,0.9458,B,XGB
+0.2,Mental and behavioural disorders,900,0.8367,B,XGB
+0.2,Musculoskeletal system,1034,0.795,B,XGB
+0.2,Nervous system,254,0.4685,B,XGB
+0.2,Other,436,0.3349,B,XGB
+0.2,Pregnancy and childbirth,296,0.8176,B,XGB
+0.2,Respiratory system,1119,0.8668,B,XGB
+0.2,Skin and subcutaneous tissue,494,0.6397,B,XGB
+0.2,Symptoms and signs not elsewhere classified,3565,0.9433,B,XGB
+0.05,Circulatory system,551,0.9256,B,LGBM
+0.05,Digestive system,916,0.9541,B,LGBM
+0.05,Ear,181,0.8785,B,LGBM
+0.05,"Endocrine, nutritional and metabolic",232,0.7672,B,LGBM
+0.05,Factors influencing health status,768,0.763,B,LGBM
+0.05,Genitourinary system,772,0.9197,B,LGBM
+0.05,Infectious and parasitic diseases,386,0.8316,B,LGBM
+0.05,Injury and poisoning,2693,0.9918,B,LGBM
+0.05,Mental and behavioural disorders,900,0.9511,B,LGBM
+0.05,Musculoskeletal system,1034,0.9739,B,LGBM
+0.05,Nervous system,254,0.7756,B,LGBM
+0.05,Other,436,0.5803,B,LGBM
+0.05,Pregnancy and childbirth,296,0.9493,B,LGBM
+0.05,Respiratory system,1119,0.9732,B,LGBM
+0.05,Skin and subcutaneous tissue,494,0.9291,B,LGBM
+0.05,Symptoms and signs not elsewhere classified,3565,0.9966,B,LGBM
+0.1,Circulatory system,551,0.833,B,LGBM
+0.1,Digestive system,916,0.9072,B,LGBM
+0.1,Ear,181,0.8122,B,LGBM
+0.1,"Endocrine, nutritional and metabolic",232,0.5302,B,LGBM
+0.1,Factors influencing health status,768,0.556,B,LGBM
+0.1,Genitourinary system,772,0.8187,B,LGBM
+0.1,Infectious and parasitic diseases,386,0.671,B,LGBM
+0.1,Injury and poisoning,2693,0.9747,B,LGBM
+0.1,Mental and behavioural disorders,900,0.9044,B,LGBM
+0.1,Musculoskeletal system,1034,0.9139,B,LGBM
+0.1,Nervous system,254,0.5787,B,LGBM
+0.1,Other,436,0.4472,B,LGBM
+0.1,Pregnancy and childbirth,296,0.8851,B,LGBM
+0.1,Respiratory system,1119,0.9383,B,LGBM
+0.1,Skin and subcutaneous tissue,494,0.8563,B,LGBM
+0.1,Symptoms and signs not elsewhere classified,3565,0.984,B,LGBM
+0.2,Circulatory system,551,0.6733,B,LGBM
+0.2,Digestive system,916,0.8079,B,LGBM
+0.2,Ear,181,0.7348,B,LGBM
+0.2,"Endocrine, nutritional and metabolic",232,0.306,B,LGBM
+0.2,Factors influencing health status,768,0.3529,B,LGBM
+0.2,Genitourinary system,772,0.6593,B,LGBM
+0.2,Infectious and parasitic diseases,386,0.2953,B,LGBM
+0.2,Injury and poisoning,2693,0.9242,B,LGBM
+0.2,Mental and behavioural disorders,900,0.8378,B,LGBM
+0.2,Musculoskeletal system,1034,0.7921,B,LGBM
+0.2,Nervous system,254,0.4528,B,LGBM
+0.2,Other,436,0.3417,B,LGBM
+0.2,Pregnancy and childbirth,296,0.7736,B,LGBM
+0.2,Respiratory system,1119,0.8731,B,LGBM
+0.2,Skin and subcutaneous tissue,494,0.6883,B,LGBM
+0.2,Symptoms and signs not elsewhere classified,3565,0.9254,B,LGBM
+0.05,Circulatory system,551,0.9256,B,STACK
+0.05,Digestive system,916,0.9531,B,STACK
+0.05,Ear,181,0.8398,B,STACK
+0.05,"Endocrine, nutritional and metabolic",232,0.8276,B,STACK
+0.05,Factors influencing health status,768,0.7448,B,STACK
+0.05,Genitourinary system,772,0.9249,B,STACK
+0.05,Infectious and parasitic diseases,386,0.9223,B,STACK
+0.05,Injury and poisoning,2693,0.987,B,STACK
+0.05,Mental and behavioural disorders,900,0.9478,B,STACK
+0.05,Musculoskeletal system,1034,0.9623,B,STACK
+0.05,Nervous system,254,0.8031,B,STACK
+0.05,Other,436,0.5917,B,STACK
+0.05,Pregnancy and childbirth,296,0.9324,B,STACK
+0.05,Respiratory system,1119,0.9786,B,STACK
+0.05,Skin and subcutaneous tissue,494,0.9433,B,STACK
+0.05,Symptoms and signs not elsewhere classified,3565,0.995,B,STACK
+0.1,Circulatory system,551,0.853,B,STACK
+0.1,Digestive system,916,0.9269,B,STACK
+0.1,Ear,181,0.7901,B,STACK
+0.1,"Endocrine, nutritional and metabolic",232,0.5259,B,STACK
+0.1,Factors influencing health status,768,0.5573,B,STACK
+0.1,Genitourinary system,772,0.8562,B,STACK
+0.1,Infectious and parasitic diseases,386,0.7409,B,STACK
+0.1,Injury and poisoning,2693,0.9655,B,STACK
+0.1,Mental and behavioural disorders,900,0.8878,B,STACK
+0.1,Musculoskeletal system,1034,0.9197,B,STACK
+0.1,Nervous system,254,0.6457,B,STACK
+0.1,Other,436,0.4197,B,STACK
+0.1,Pregnancy and childbirth,296,0.875,B,STACK
+0.1,Respiratory system,1119,0.9446,B,STACK
+0.1,Skin and subcutaneous tissue,494,0.8684,B,STACK
+0.1,Symptoms and signs not elsewhere classified,3565,0.9795,B,STACK
+0.2,Circulatory system,551,0.6715,B,STACK
+0.2,Digestive system,916,0.8177,B,STACK
+0.2,Ear,181,0.6796,B,STACK
+0.2,"Endocrine, nutritional and metabolic",232,0.2457,B,STACK
+0.2,Factors influencing health status,768,0.3398,B,STACK
+0.2,Genitourinary system,772,0.6632,B,STACK
+0.2,Infectious and parasitic diseases,386,0.3601,B,STACK
+0.2,Injury and poisoning,2693,0.9239,B,STACK
+0.2,Mental and behavioural disorders,900,0.8289,B,STACK
+0.2,Musculoskeletal system,1034,0.7998,B,STACK
+0.2,Nervous system,254,0.4331,B,STACK
+0.2,Other,436,0.3165,B,STACK
+0.2,Pregnancy and childbirth,296,0.7669,B,STACK
+0.2,Respiratory system,1119,0.8579,B,STACK
+0.2,Skin and subcutaneous tissue,494,0.6538,B,STACK
+0.2,Symptoms and signs not elsewhere classified,3565,0.9405,B,STACK

@@ -1,0 +1,952 @@
+variable,years_present,n_years,use,reason,description
+ABG,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Arterial blood gases (ABG)
+ADISP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Disposition of live discharges
+ADMDIV,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",DOES YOUR HOSPITAL CONTINUE TO ADMIT
+ADMIT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Admitted to:
+ADMITHOS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Admit to this hospital
+ADMTPHYS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Admitting physician
+ADVTRIAG,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Advanced triage (triage-based care) protocols
+AGEDAYS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",AGE IN DAYS FOR PATIENTS LESS THAN ONE YEAR
+AGEFL,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","Was patient age imputed, calculated or reported?"
+AGER,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",AGE RECODE
+ALZHD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Alzheimer’s disease/dementia
+AMBDIV,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",DID YOUR ED GO ON AMBULANCE DIVERSION IN
+AMBTRANSFER,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","If “Yes” to Arrival by Ambulance, was the patient"
+ANYIMAGE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),Any imaging
+ARRTIME,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",ARRIVAL TIME (military time)
+ATTPHYS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),ED attending physician
+BAC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),BAC (blood alcohol concentration)
+BDATEFL,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Was patient birth date imputed?
+BEDCZAR,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOES YOUR HOSPITAL HAVE A BED
+BEDDATA,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",HOW OFTEN ARE HOSPITAL BED CENSUS DATA
+BEDREG,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Bedside registration
+BLADCATH,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Bladder catheter
+BLANK1,"2016,2017,2018",3,Excluded,"Sampling weight, design variable, identifier or placeholder",PLACEHOLDER FOR [LOV] LENGTH OF VISIT
+BLANK3,"2016,2017",2,Excluded,"Sampling weight, design variable, identifier or placeholder",PLACEHOLDER FOR [OBSSTAY] Length of stay in
+BLANK4,"2016,2017",2,Excluded,"Sampling weight, design variable, identifier or placeholder",PLACEHOLDER FOR [STAY24] ED discharge greater than
+BLOODCX,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),"Culture, blood"
+BMP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Basic metabolic panel
+BNP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),BNP (Brain natriuretic peptide)
+BOARD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",ARE ADMITTED ED PATIENTS EVER “BOARDED” FOR
+BOARDED,"2018,2019,2020,2021,2022",5,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Length of time boarded in the ED in minutes.
+BOARDHOS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",DOES YOUR ED ALLOW SOME ADMITTED
+BPAP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),BPAP/CPAP
+BPDIASD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Vital signs taken AFTER triage (not available at triage),Vitals taken after triage: Diastolic blood pressure
+BPSYSD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Vital signs taken AFTER triage (not available at triage),Vitals taken after triage: Systolic blood pressure
+BUNCREAT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Creatinine/Renal function panel
+CARDENZ,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Cardiac enzymes
+CARDMON,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),Cardiac monitor
+CASTSPLINT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),"Cast, splint, wrap"
+CATRIAGE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Computer-assisted triage
+CATSCAN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),CT scan (any)
+CAUSE1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Injury/poisoning variable derived from diagnosis (S/T) and cause codes (leakage; verified in documentation),"CAUSE #1 (ICD-10-CM, V-YCodes)"
+CAUSE2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Injury/poisoning variable derived from diagnosis (S/T) and cause codes (leakage; verified in documentation),"CAUSE #2 (ICD-10-CM, V-Y codes)"
+CAUSE3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Injury/poisoning variable derived from diagnosis (S/T) and cause codes (leakage; verified in documentation),"CAUSE #3 (ICD-10-CM, V-Y codes)"
+CBC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),CBC (Complete blood count)
+CEBVD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Cerebrovascular disease/history of stroke (CVA) or transient
+CENTLINE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Central line
+CMP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Comprehensive metabolic panel
+COMSTAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT10,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT11,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT12,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT13,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT14,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT15,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT16,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT17,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT18,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT19,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT20,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT21,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT22,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT23,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT24,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT25,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT26,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT27,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT28,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT29,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT30,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT6,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT7,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT8,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+COMSTAT9,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),COMPOSITION STATUS CODE
+CONSULT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Consulting physician
+CONTSUB1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB10,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB11,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB12,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB13,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB14,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB15,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB16,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB17,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB18,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB19,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB20,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB21,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB22,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB23,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB24,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB25,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB26,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB27,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB28,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB29,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB30,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB6,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB7,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB8,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+CONTSUB9,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),CONTROLLED SUBSTANCE STATUS CODE
+COVIDANTIBODY,2022,1,Excluded,Laboratory / diagnostic test ordered (post-assessment),Coronavirus disease (COVID-19) antibody test
+COVIDTEST,2022,1,Excluded,Laboratory / diagnostic test ordered (post-assessment),Coronavirus disease (COVID-19) test
+COVID_VALIDATION,"2020,2021",2,Excluded,"Sampling weight, design variable, identifier or placeholder",Created checkbox based on validated
+CPR,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),CPR
+CPSUM,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",CLUSTERED PSU MARKER (masked)
+CSTRATM,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",CLUSTERED PSU STRATUM MARKER (masked)
+CTAB,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),CT scan – abdomen/pelvis
+CTCHEST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),CT scan – chest
+CTCONTRAST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),Was CT Scan ordered/provided with intravenous
+CTHEAD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),CT scan - head
+CTOTHER,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),CT scan – other
+CTUNK,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),CT scan – site not specified
+DASHBORD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","Electronic dashboard (i.e., displays updated patient"
+DDIMER,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),D-dimer
+DIABTYP0,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Diabetes mellitus (DM) – Type unspecified
+DIAG2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),DIAGNOSIS # 2 (ICD-10-CM) There is an
+DIAG3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),DIAGNOSIS # 3 (ICD-10-CM) There is an
+DIAG4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),DIAGNOSIS # 4 (ICD-10-CM) There is an
+DIAG5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),DIAGNOSIS # 5 (ICD-10-CM) There is an
+DIAGSCRN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),Were diagnostic services ordered or provided at this
+DIEDED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Died in ED
+DOA,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",DOA (dead on arrival)
+DRUGID1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),DRUG ID (See p. 147 for more information.)
+DRUGID10,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID11,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID12,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID13,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID14,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID15,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID16,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID17,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID18,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID19,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID20,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID21,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID22,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID23,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID24,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID25,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID26,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID27,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID28,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID29,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID30,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID6,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID7,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID8,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Drug ID
+DRUGID9,"2016,2017,2018,2019,2020,2021",6,Excluded,Medication variable (post-assessment),Drug ID
+EBILLANYE,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOES YOUR ED SUBMIT CLAIMS
+ECONTR,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DO YOU PRESCRIBE CONTROLLED
+ECONTSCRIPR,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",IF YES TO PRESCRIBING CONTROLLED
+ECPOEER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",ORDERS FOR PRESCRIPTIONS
+ECTOEER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",ORDERING LAB TESTS
+EDATAREPER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",PROVIDING DATA TO CREATE REPORTS ON
+EDEMOGER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",REPORTING PATIENT HISTORY AND
+EDHIV,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",HIV infection/AIDS
+EDINFO,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","WHEN PATIENTS ARRIVE AT THE ED, ARE YOU ABLE"
+EDISCHSRE1,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",SEND ELECTRONICALLY
+EDISCHSRE2,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RECEIVE ELECTRONICALLY
+EDISCHSRE3,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DO NOT SEND ELECTRONICALLY
+EDPRIM,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",WHEN PATIENTS WITH IDENTIFIED PRIMARY CARE
+EDPTOR,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Separate operating room dedicated to ED patients
+EDWT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",EMERGENCY DEPARTMENT WEIGHT
+EEDSRE1,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",SEND ELECTRONICALLY
+EEDSRE2,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RECEIVE ELECTRONICALLY
+EEDSRE3,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DO NOT SEND ELECTRONICALLY
+EGENLISTER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",GENERATING LIST OF PATIENTS WITH
+EHRINSE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOES YOUR ED HAVE PLANS FOR INSTALLING A
+EIMGRESER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",VIEWING IMAGING RESULTS
+EKG,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),EKG/ECG
+ELECTROL,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Electrolytes
+EMEDALGER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RECORDING PATIENT’S MEDICATIONS AND
+EMEDIDER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RECONCILING LISTS OF PATIENTS’ MEDICATIONS
+EMEDRES,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOES YOUR HOSPITAL HAVE AN EMERGENCY
+EMRED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOES YOUR ED USE AN ELECTRONIC HEALTH
+EMSGER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",EXCHANGING SECURE MESSAGES WITH PATIENTS
+EMT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EMT
+ENDOINT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Endotracheal intubation
+EPISODE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",EPISODE OF CARE
+EPNOTESER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RECORDING CLINICAL NOTES
+EPROLSTER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",IF YES TO RECORDING PATIENT HISTORY AND
+EPTEDUER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",VIEWING IDENTIFYING EDUCATIONAL
+ERADIER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",ORDERING RADIOLOGY TESTS
+EREMINDER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",REMINDERS FOR GUIDELINE-BASED
+ERESULTER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",VIEWING LAB RESULTS
+ESCRIPER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","IF YES TO ORDERING PRESCRIPTIONS, ARE"
+ESHAREE,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOES YOUR HOSPITAL SHARE ANY PATIENT
+ESHARERE,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",IF YES TO DOES YOUR HOSPITAL SHARE ANY
+ESHARESE,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",IF YES TO DOES YOUR HOSPITAL SHARE ANY
+ESRD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",End-stage renal disease (ESRD)
+ESUMCSRE1,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",SEND ELECTRONICALLY
+ESUMCSRE2,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RECEIVE ELECTRONICALLY
+ESUMCSRE3,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DO NOT SEND ELECTRONICALLY
+ESUMER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",PROVIDING PATIENTS WITH CLINICAL SUMMARIES
+ETHIM,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",ETHNICITY (WITH MISSING DATA IMPUTED)
+ETHNICFL,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Was patient ethnicity imputed?
+ETHUN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",ETHNICITY (UNIMPUTED)
+ETOHAB,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),"Alcohol misuse, abuse, or dependence"
+EWARNER,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","IF YES TO ORDERING PRESCRIPTIONS, ARE"
+EXPSPACE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",DO YOU HAVE PLANS TO EXPAND YOUR ED’S
+FASTTRAK,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Separate fast track unit for non-urgent care
+FLUTEST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Influenza test
+GLUCOSE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),"Glucose, serum"
+GPMED1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #1 given in ED or Rx at discharge?
+GPMED10,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #10 given in ED or Rx at discharge?
+GPMED11,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #11 given in ED or Rx at discharge?
+GPMED12,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #12 given in ED or Rx at discharge?
+GPMED13,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #13 given in ED or Rx at discharge?
+GPMED14,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #14 given in ED or Rx at discharge?
+GPMED15,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #15 given in ED or Rx at discharge?
+GPMED16,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #16 given in ED or Rx at discharge?
+GPMED17,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #17 given in ED or Rx at discharge?
+GPMED18,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #18 given in ED or Rx at discharge?
+GPMED19,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #19 given in ED or Rx at discharge?
+GPMED2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #2 given in ED or Rx at discharge?
+GPMED20,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #20 given in ED or Rx at discharge?
+GPMED21,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #21 given in ED or Rx at discharge?
+GPMED22,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #22 given in ED or Rx at discharge?
+GPMED23,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #23 given in ED or Rx at discharge?
+GPMED24,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #24 given in ED or Rx at discharge?
+GPMED25,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #25 given in ED or Rx at discharge?
+GPMED26,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #26 given in ED or Rx at discharge?
+GPMED27,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #27 given in ED or Rx at discharge?
+GPMED28,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #28 given in ED or Rx at discharge?
+GPMED29,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #29 given in ED or Rx at discharge?
+GPMED3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #3 given in ED or Rx at discharge?
+GPMED30,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #30 given in ED or Rx at discharge?
+GPMED4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #4 given in ED or Rx at discharge?
+GPMED5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #5 given in ED or Rx at discharge?
+GPMED6,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #6 given in ED or Rx at discharge?
+GPMED7,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #7 given in ED or Rx at discharge?
+GPMED8,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #8 given in ED or Rx at discharge?
+GPMED9,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Was medication #9 given in ED or Rx at discharge?
+HDDIAG1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),HOSPITAL DISCHARGE DIAGNOSIS #1 (ICD-10-CM)
+HDDIAG2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),HOSPITAL DISCHARGE DIAGNOSIS #2 (ICD-10-CM)
+HDDIAG3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),HOSPITAL DISCHARGE DIAGNOSIS #3 (ICD-10-CM)
+HDDIAG4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),HOSPITAL DISCHARGE DIAGNOSIS #4 (ICD-10-CM)
+HDDIAG5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),HOSPITAL DISCHARGE DIAGNOSIS #5 (ICD-10-CM)
+HDSTAT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Hospital discharge status
+HHSMUE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOES YOUR CURRENT SYSTEM MEET MEANINGFUL
+HIVTEST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),HIV test
+HLIST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOES YOUR HOSPITAL HAVE HOSPITALISTS ON
+HLISTED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DO THE HOSPITALISTS ON STAFF AT YOUR
+HOSPCODE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",HOSPITAL CODE
+HPE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),History of pulmonary embolism (PE) or deep vein thrombosis
+HYPLIPID,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Hyperlipidemia
+IMBED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Immediate bedding (no triage when ED is not at capacity
+INCDRAIN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Incision & drainage (I&D)
+INCPHYS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),"IN THE LAST TWO YEARS, DID YOUR ED’S"
+INCSHX,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),"IN THE LAST TWO YEARS, DID YOUR ED INCREASE"
+INJPOISAD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Injury/poisoning variable derived from diagnosis (S/T) and cause codes (leakage; verified in documentation),"IS THIS VISIT RELATED TO AN INJURY/TRAUMA,"
+INJURY,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Injury/poisoning variable derived from diagnosis (S/T) and cause codes (leakage; verified in documentation),"IS THIS VISIT RELATED TO AN INJURY/TRAUMA,"
+INJURY72,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","Did the injury/trauma, overdose/poisoning, or adverse"
+INJURY_ENC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Injury/poisoning variable derived from diagnosis (S/T) and cause codes (leakage; verified in documentation),Type of encounter for injury visits
+INTENT15,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",IS THIS INJURY/TRAUMA OR
+IVFLUIDS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),IV fluids
+KIOSELCHK,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Kiosk self check-in
+LACTATE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Lactate
+LBTC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Left before treatment complete (LBTC)
+LEFTAMA,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Left AMA (against medical advice)
+LFT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Liver enzymes/Hepatic function panel
+LOS,"2019,2020,2021,2022",4,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Length of stay in hospital (days)
+LOV,"2018,2019,2020,2021,2022",5,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",LENGTH OF VISIT (minutes)
+LUMBAR,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Lumbar puncture (LP)
+LWBS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Left without being seen (LWBS)
+MED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),WERE MEDICATIONS OR IMMUNIZATIONS GIVEN AT
+MED1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #1
+MED10,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #10
+MED11,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #11
+MED12,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #12
+MED13,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #13
+MED14,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #14
+MED15,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #15
+MED16,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #16
+MED17,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #17
+MED18,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #18
+MED19,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #19
+MED2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #2
+MED20,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #20
+MED21,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #21
+MED22,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #22
+MED23,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #23
+MED24,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #24
+MED25,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #25
+MED26,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #26
+MED27,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #27
+MED28,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #28
+MED29,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #29
+MED3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #3
+MED30,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #30
+MED4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #4
+MED5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #5
+MED6,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #6
+MED7,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #7
+MED8,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #8
+MED9,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MEDICATION #9
+MHPROV,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),Other mental health provider
+MRI,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),MRI
+MRICONTRAST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),Was MRI ordered/provided with intravenous (IV)
+MSA,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",METROPOLITAN STATISTICAL AREA STATUS (Based on
+NEBUTHER,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Nebulizer therapy
+NODISP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",No answer to item
+NOFU,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",No follow-up planned
+NOPAY,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),No answer to expected source of payment item
+NOPROVID,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),No answer to item
+NUMDIS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",NUMBER OF MEDICATIONS PRESCRIBED AT
+NUMGIV,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),NUMBER OF MEDICATIONS GIVEN IN ED
+NUMMED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),NUMBER OF MEDICATIONS CODED
+NURSEPR,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),Nurse practitioner
+OBSCLIN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",DOES YOUR ED HAVE AN OBSERVATION OR
+OBSDIS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)","Admit to observation unit, then discharged"
+OBSHOS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)","Admit to observation unit, then hospitalized"
+OBSHOSP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Hospitalists
+OBSPHYSED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",ED physicians
+OBSPHYSOT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Other physicians
+OBSPHYSUN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Unknown
+OBSSEP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",IF YES TO DOES YOUR ED HAVE AN OBERVATION OR
+OBSSTAY,"2018,2019,2020,2021,2022",5,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Length of stay in observation unit (minutes) (for those
+OSA,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Obstructive sleep apnea (OSA)
+OSTPRSIS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Osteoporosis
+OTHCX,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),"Culture, other"
+OTHDISP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Other visit disposition
+OTHERBLD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Other blood test
+OTHIMAGE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),Other imaging
+OTHPROC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Other procedure
+OTHPROV,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),Other provider
+OTHRTEST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),Other test/service
+PATCODE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",PATIENT CODE - A number assigned to identify each
+PATWT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",PATIENT VISIT WEIGHT (See page 29 in Section I.)
+PAYDK,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EXPECTED SOURCE(S) OF PAYMENT FOR THIS VISIT:
+PAYMCAID,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EXPECTED SOURCE(S) OF PAYMENT FOR THIS
+PAYMCARE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EXPECTED SOURCE(S) OF PAYMENT FOR THIS
+PAYNOCHG,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EXPECTED SOURCE(S) OF PAYMENT FOR THIS
+PAYOTH,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EXPECTED SOURCE(S) OF PAYMENT FOR THIS VISIT:
+PAYPRIV,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EXPECTED SOURCE(S) OF PAYMENT FOR THIS VISIT:
+PAYSELF,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EXPECTED SOURCE(S) OF PAYMENT FOR THIS
+PAYTYPER,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),RECODED PRIMARY EXPECTED SOURCE OF
+PAYWKCMP,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),EXPECTED SOURCE(S) OF PAYMENT FOR THIS
+PELVIC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Pelvic exam
+PHYSASST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),Physician assistant
+PHYSPRACTRIA,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),Physician/practitioner at triage
+POOLNURS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","“Pool” nurses (i.e., nurses that can be pulled to the ED"
+PRDIAG1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),"IS DIAGNOSIS #1 PROBABLE, QUESTIONABLE, OR"
+PRDIAG2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),"IS DIAGNOSIS #2 PROBABLE, QUESTIONABLE, OR"
+PRDIAG3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),"IS DIAGNOSIS #3 PROBABLE, QUESTIONABLE, OR"
+PRDIAG4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),"IS DIAGNOSIS #4 PROBABLE, QUESTIONABLE, OR"
+PRDIAG5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),"IS DIAGNOSIS #5 PROBABLE, QUESTIONABLE, OR"
+PREGTEST,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Pregnancy/HCG test
+PRESCR1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR10,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR11,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR12,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR13,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR14,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR15,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR16,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR17,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR18,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR19,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR20,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR21,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR22,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR23,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR24,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR25,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR26,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR27,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR28,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR29,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR30,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR5,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR6,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR7,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR8,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PRESCR9,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),PRESCRIPTION STATUS CODE
+PROC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Were procedures provided at this visit?
+PTONLINEE1,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",VIEW THEIR MEDICAL RECORDS ONLINE
+PTONLINEE2,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DOWNLOAD AND TRANSMIT HEALTH
+PTONLINEE3,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",REQUEST CORRECTIONS TO THEIR
+PTONLINEE4,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",ENTER THEIR HEALTH INFORMATION ONLINE
+PTONLINEE5,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",UPLOAD THEIR DATA FROM SELF-MONITORING
+PTONLINEE6,"2016,2017,2018",3,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",NONE OF THE ABOVE
+PTTINR,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Prothrombin time (PT/PTT/INR)
+PULSED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Vital signs taken AFTER triage (not available at triage),Vitals taken after triage: Heart rate (beats per minute)
+RACER,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RACE (WITH MISSING DATA IMPUTED)
+RACERETH,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RACE/ETHNICITY (WITH MISSING DATA IMPUTED)
+RACERFL,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Was patient race imputed?
+RACEUN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",RACE (UNIMPUTED)
+REGDIV,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",IS AMBULANCE DIVERSION ACTIVELY MANAGED ON
+RESIDNCE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",PATIENT RESIDENCE
+RESINT,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),ED resident/intern
+RESPRD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Vital signs taken AFTER triage (not available at triage),Vitals taken after triage: Respiratory rate (breaths per
+RETREFFU,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Return/Refer to physician/clinic for FU
+RETRNED,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Return to ED
+RFID,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","Radio frequency identification (RFID) tracking (i.e., shows"
+RNLPN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),RN/LPN
+RX10CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX10CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX10CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX10CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX10V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX10V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX10V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX10V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX10V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX10V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX10V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX10V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX10V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX10V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX10V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX10V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX11CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX11CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX11CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX11CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX11V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX11V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX11V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX11V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX11V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX11V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX11V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX11V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX11V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX11V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX11V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX11V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX12CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX12CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX12CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX12CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX12V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX12V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX12V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX12V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX12V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX12V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX12V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX12V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX12V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX12V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX12V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX12V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX13CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX13CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX13CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX13CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX13V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX13V1C2,"2016,2017,2018,2022",4,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX13V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX13V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX13V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX13V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX13V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX13V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX13V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX13V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX13V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX13V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX14CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX14CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX14CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX14CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX14V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX14V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX14V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX14V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX14V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX14V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX14V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX14V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX14V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX14V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX14V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX14V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX15CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX15CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX15CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX15CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX15V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX15V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX15V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX15V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX15V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX15V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX15V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX15V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX15V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX15V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX15V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX15V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX16CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX16CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX16CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX16CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX16V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX16V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX16V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX16V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX16V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX16V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX16V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX16V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX16V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX16V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX16V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX16V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX17CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX17CAT2,"2019,2020,2021,2022",4,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX17CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX17CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX17V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX17V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX17V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX17V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX17V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX17V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX17V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX17V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX17V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX17V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX17V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX17V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX18CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX18CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX18CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX18CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX18V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX18V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX18V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX18V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX18V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX18V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX18V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX18V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX18V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX18V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX18V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX18V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX19CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX19CAT2,"2016,2017,2018,2019,2020,2021",6,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX19CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX19CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX19V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX19V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX19V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX19V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX19V2C1,"2016,2017,2018,2019,2020,2021",6,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX19V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX19V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX19V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX19V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX19V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX19V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX19V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX1CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1
+RX1CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX1CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX1CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX1V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX1V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX1V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX1V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX1V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX1V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX1V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX1V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX1V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX1V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX1V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX1V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX20CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX20CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX20CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX20CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX20V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX20V1C2,"2016,2017,2018,2019,2020,2021",6,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX20V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX20V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX20V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX20V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX20V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX20V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX20V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX20V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX20V3C3,"2016,2017,2018,2019,2020,2021",6,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX20V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX21CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX21CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX21CAT3,"2016,2017,2018,2019,2020,2021",6,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX21CAT4,"2016,2017,2018,2019,2020,2021",6,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX21V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX21V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX21V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX21V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX21V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX21V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX21V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX21V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX21V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX21V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX21V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX21V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX22CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX22CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX22CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX22CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX22V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX22V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX22V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX22V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX22V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX22V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX22V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX22V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX22V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX22V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX22V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX22V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX23CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX23CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX23CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX23CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX23V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX23V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX23V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX23V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX23V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX23V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX23V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX23V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX23V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX23V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX23V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX23V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX24CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX24CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX24CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX24CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX24V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX24V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX24V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX24V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX24V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX24V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX24V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX24V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX24V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX24V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX24V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX24V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX25CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX25CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX25CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX25CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX25V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX25V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX25V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX25V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX25V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX25V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX25V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX25V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX25V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX25V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX25V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX25V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX26CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX26CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX26CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX26CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX26V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX26V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX26V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX26V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX26V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX26V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX26V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX26V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX26V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX26V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX26V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX26V3C4,"2019,2020,2021,2022",4,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX27CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX27CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX27CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX27CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX27V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX27V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX27V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX27V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX27V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX27V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX27V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX27V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX27V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX27V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX27V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX27V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX28CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX28CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX28CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX28CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX28V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX28V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX28V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX28V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX28V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX28V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX28V2C3,"2016,2017,2018",3,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX28V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX28V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX28V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX28V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX28V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX29CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX29CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX29CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX29CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX29V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX29V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX29V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX29V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX29V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX29V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX29V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX29V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX29V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX29V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX29V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX29V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX2CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1
+RX2CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX2CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX2CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX2V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX2V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX2V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX2V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX2V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX2V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX2V2C3,"2016,2017,2018,2019,2020,2021",6,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX2V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX2V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX2V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX2V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX2V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX30CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX30CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX30CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX30CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX30V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX30V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX30V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX30V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX30V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX30V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX30V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX30V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX30V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX30V3C2,"2016,2017,2018",3,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX30V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX30V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX3CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1
+RX3CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX3CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX3CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX3V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX3V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX3V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX3V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX3V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX3V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX3V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX3V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX3V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX3V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX3V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX3V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX4CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1
+RX4CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX4CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX4CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX4V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX4V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX4V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX4V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX4V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX4V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX4V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX4V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX4V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX4V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX4V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX4V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX5CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1
+RX5CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX5CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX5CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX5V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX5V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX5V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX5V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX5V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX5V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX5V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX5V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX5V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX5V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX5V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX5V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX6CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1
+RX6CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX6CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX6CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX6V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX6V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX6V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX6V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX6V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX6V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX6V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX6V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX6V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX6V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX6V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX6V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX7CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1
+RX7CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX7CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX7CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX7V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX7V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX7V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX7V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX7V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX7V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX7V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX7V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX7V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX7V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX7V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX7V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX8CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX8CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX8CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX8CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX8V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX8V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX8V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX8V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX8V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX8V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX8V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX8V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX8V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX8V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX8V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX8V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+RX9CAT1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 1 (therapeutic class)
+RX9CAT2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 2
+RX9CAT3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 3
+RX9CAT4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),MULTUM DRUG CATEGORY # 4
+RX9V1C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 1
+RX9V1C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 2
+RX9V1C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 3
+RX9V1C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 1 of MULTUM DRUG CATEGORY # 4
+RX9V2C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 1
+RX9V2C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 2
+RX9V2C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 3
+RX9V2C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 2 of MULTUM DRUG CATEGORY # 4
+RX9V3C1,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 1
+RX9V3C2,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 2
+RX9V3C3,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 3
+RX9V3C4,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Medication variable (post-assessment),Level 3 of MULTUM DRUG CATEGORY # 4
+SEEN72,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",WAS PATIENT SEEN IN THIS ED WITHIN THE
+SETTYPE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Sampling weight, design variable, identifier or placeholder",SETTING TYPE
+SEXFL,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Was patient sex imputed?
+SKINADH,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Skin adhesives
+STAY24,"2018,2019,2020,2021,2022",5,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",ED discharge greater than 24 hours
+SUBSTAB,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Substance abuse or dependence
+SURGDAY,"2016,2017,2019,2020,2021,2022",6,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",HOW MANY DAYS IN A WEEK ARE INPATIENT
+SUTURE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),Suturing/staples
+TEMPDF,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Vital signs taken AFTER triage (not available at triage),Vitals taken after triage: Temperature in Farenheit
+TOTDIAG,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Other/derived diagnosis field (leakage),TOTAL NUMBER OF DIAGNOSTIC SERVICES
+TOTHRDIVR,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Provider seen or payment item (not triage information / not in approved list),WHAT IS THE TOTAL NUMBER OF HOURS YOUR
+TOTPROC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Procedure or consultation (post-assessment),TOTAL NUMBER OF PROCEDURES PROVIDED
+TOXSCREN,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Toxicology screen
+TRANNH,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Return/transfer to nursing home
+TRANOTH,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Transfer to non-psychiatric hospital
+TRANPSYC,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",Transfer to psychiatric hospital
+TRTCX,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),"Culture, throat"
+ULTRASND,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),Ultrasound
+URINE,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),Urinalysis (UA) or urine dipstick
+URINECX,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),"Culture, urine"
+VDAYR,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",DAY OF WEEK OF VISIT
+VITALSD,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Vital signs taken AFTER triage (not available at triage),Does the chart contain vital signs taken after triage?
+VMONTH,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",MONTH OF VISIT
+WAITTIME,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Disposition, length-of-visit, waiting-time, boarding or outcome variable (post-triage)",WAITING TIME TO FIRST PROVIDER
+WIRELESS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item",Wireless communication devices by providers
+WOUNDCX,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Laboratory / diagnostic test ordered (post-assessment),"Culture, wound"
+XRAY,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,Imaging / diagnostic test (post-assessment),X-ray
+ZONENURS,"2016,2017,2018,2019,2020,2021,2022",7,Excluded,"Not in approved triage input list (Section 2.2); visit-level administrative, patient characteristic or hospital-survey item","Zone nursing (i.e., all of a nurse’s patients are located"
+AGE,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Demographics); Section 2.2,PATIENT AGE (IN YEARS; DERIVED FROM DATE OF VISIT
+ARREMS,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Arrival); Section 2.2,Arrival by ambulance
+ASTHMA,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Asthma
+BPDIAS,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Triage vital sign); Section 2.2,DIASTOLIC BLOOD PRESSURE
+BPSYS,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Triage vital sign); Section 2.2,SYSTOLIC BLOOD PRESSURE
+CAD,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,"Coronary artery disease (CAD), ischemic heart disease (IHD),"
+CANCER,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Cancer
+CHF,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Congestive heart failure
+CKD,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Chronic kidney disease (CKD)
+COPD,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Chronic obstructive pulmonary disease (COPD)
+DEPRN,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Depression
+DIABTYP1,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Diabetes mellitus (DM) – Type I
+DIABTYP2,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Diabetes mellitus (DM) – Type II
+HTN,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Hypertension
+IMMEDR,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Triage assessment); Section 2.2,IMMEDIACY WITH WHICH PATIENT SHOULD BE SEEN
+NOCHRON,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,None of the above
+OBESITY,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Obesity
+PAINSCALE,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Triage assessment); Section 2.2,PAIN SCALE
+POPCT,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Triage vital sign); Section 2.2,PULSE OXIMETRY (percent)
+PULSE,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Triage vital sign); Section 2.2,HEART RATE
+RESPR,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Triage vital sign); Section 2.2,RESPIRATORY RATE
+RFV1,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Reason for visit); Section 2.2,REASON # 1
+RFV2,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Reason for visit); Section 2.2,REASON # 2
+RFV3,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Reason for visit); Section 2.2,REASON # 3
+RFV4,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Reason for visit); Section 2.2,REASON # 4
+RFV5,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Reason for visit); Section 2.2,REASON # 5
+SEX,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Demographics); Section 2.2,SEX
+TEMPF,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Triage vital sign); Section 2.2,TEMPERATURE. There is an implied decimal between the
+TOTCHRON,"2016,2017,2018,2019,2020,2021,2022",7,Input,Allowed triage-time input (Chronic condition); Section 2.2,Total number of chronic conditions
+REGION,"2016,2017,2018,2019,2020,2021,2022",7,Splitting only,Used only to define temporal and geographic splits,GEOGRAPHIC REGION (Based on actual location of the
+YEAR,"2016,2017,2018,2019,2020,2021,2022",7,Splitting only,Used only to define temporal and geographic splits,SURVEY YEAR (2016)
+DIAG1,"2016,2017,2018,2019,2020,2021,2022",7,Target,"Primary diagnosis, mapped to ICD-10-CM chapter groups",DIAGNOSIS #1 (ICD-10-CM) There is an
